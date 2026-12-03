@@ -12,6 +12,7 @@
 <p>Gasalt<p>
 <li>    Engineer Desktop</li>
 <li>    Engineering System</li>
+<p>Eclipse, Spec#, VSIP 2005</p>
 <li>    Enterprise Networking</li>
 <li>    Global Experience</li>
  <li>   Graphics Platform</li>
