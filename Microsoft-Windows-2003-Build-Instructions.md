@@ -119,7 +119,7 @@ The 'lib' files are in the 'NT' public sdk and ddk directories.</p>
 <li>Copy intlview.map from the tools directory and rename it SD.MAP and place it in the NT Root or %SDXROOT%</li>
 </ul> 
 <p>Once you set a razzle window you can open up 'alias' and see a list of your projects and codebases and start building projects. You might was to build the ddk and sdk first.</p>
-<p>The BAK series of projects is for personal NT projects the public->internel is a skelecton on the source tree made for Freebsd 4.0, SCO sources and Longhorn or Vista Samples.</p>
+<p>The BAK series of projects is for personal NT projects the public->internal is a skeleton on the source tree made for FreeBSD 4.0, SCO sources and Longhorn or Vista Samples.</p>
 <pre>set sdxroot=D:\NT</pre>
 <pre>You can try to run sdx.cmd</pre>
 <pre>Rename 'projects.map' in the tools directory to 'sd.map' and place in the root of the NT directory.</pre>
@@ -189,7 +189,7 @@ on Windows 10
 
 <pre>\\PATSTYLESVS.main.x86.fre</pre>
 <pre>\\%COMPUTERNAME%.main.x86.fre in BuildMachine.txt</pre>    
-<p>We look in BuildMachines.txt for the machine name, branch, architecture,and build type. If we find a match, then we set OFFICIAL_BUILD_MACHINE to the appropriate value ("primary" or "secondary") look for the the offical build machine client in sdktools->debuggers->vs->enlistment->sd.ini.txt.
+<p>We look in BuildMachines.txt for the machine name, branch, architecture,and build type. If we find a match, then we set OFFICIAL_BUILD_MACHINE to the appropriate value ("primary" or "secondary") look for the the official build machine client in sdktools->debuggers->vs->enlistment->sd.ini.txt.
 </p>
 <pre>tools\verifybuildmachine.cmd</pre>
 <pre>perl xcopy2binplace.pl</pre>
@@ -226,7 +226,7 @@ on Windows 10
 	<pre>build -cz</pre>
 	<pre>delobj.cmd to clean the source tree</pre>
 
-<h2>Lab05: The Component Object Model Stack Including the Common Language Infustructure</h2>
+<h2>Lab05: The Component Object Model Stack Including the Common Language Infrastructure</h2>
 <p>The Component Object Model
 The Component Object Model (COM) is a platform-independent, distributed, object-oriented, system for creating binary software components that can interact. COM is the foundation technology for Microsoft's OLE (compound documents), ActiveX (internet enabled components), as well as others.</p>
 
@@ -239,17 +239,15 @@ The Component Object Model (COM) is a platform-independent, distributed, object-
 <p>Besides specifying the basic binary object standard, COM defines certain basic interfaces that provide functions common to all COM-based technologies. It also provides a small number of API functions that all components require. COM has now expanded its scope to define how objects work together over a distributed environment, and added security features to ensure system and component integrity.</p>
 
 <pre>However the Beta Wiki doesn't list a Lab 05 I believe it's either the SSCLI or the COM Stack. With the .NET Framework.</pre>
-	<pre>To build the SSCLI you need Visual Studio 2005 Professional or higher in a 2000 or 2003 Virtual Machine. And Active State 
-	Perl ActivePerl-5.16.3.1603-MSWin32-x86-296746.msi or ActivePerl-5.16.3.1603-MSWin32-x64-296746.msi for 64-Bit
-	</pre>
-	<pre>extract the sscli20_20060311.tgz for 2.0 or 1.0 sscli_20021101.tgz sscli_ref_20021101.tgz and and Gyro Genetrics with 1.0 
+<pre>To build the SSCLI you need Visual Studio 2005 Professional or higher in a 2000 or 2003 Virtual Machine. And Active State 	Perl ActivePerl-5.16.3.1603-MSWin32-x86-296746.msi or ActivePerl-5.16.3.1603-MSWin32-x64-296746.msi for 64-Bit</pre>
+<pre>extract the sscli20_20060311.tgz for 2.0 or 1.0 sscli_20021101.tgz sscli_ref_20021101.tgz and and Gyro Genetrics with 1.0 
 	and execute env.bat at the root of the directory. To set the free or checked environment then execute buildall.cmd.</pre>
 	<pre>To build the COM stack run build -cz in the root of the COM directory or lab.</pre>
 
 
 <h2>Lab06: User interface</h2>
 <pre>Copy NT\shell directory to Lab06. The UI Stack should build without error in the Virtual Lab.
-	 You might have issues in the Physical Lab. With the GNUmakfile
+	 You might have issues in the Physical Lab. With the GNUmakefile
 </pre>
 <pre>build -cz</pre>
 <pre>delobj.cmd to clean the source tree</pre>
@@ -315,10 +313,9 @@ If you want to wait 6 to 12 hours for a new clean build you'll type this:
 <pre>perl tools\timebuild.pl -!NOCLEANBUILD -NOSYNC -NOSCORCH  -NOPOSTBUILD</pre>
 <pre>build -cz</pre>
 
-<img src="../screen/VirtualBox_Windows XP Professional_14_04_2023_21_49_34.png" alt="Windows VS ENV" width="600" height="300">
 <p>POSTBUILD:</p>
 
-<h2> Building the .NET Framework 1.1</h2>
+<h2>Building the .NET Framework 1.1</h2>
 
 <p>Open a command prompt.</p>
 
