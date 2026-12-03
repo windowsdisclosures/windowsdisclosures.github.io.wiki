@@ -1,14 +1,3 @@
-<!DOCTYPE HTML>
-<html>
-	<body>
-		<div id="page-wrapper">
-			<!-- Main -->
-				<div id="main">
-					<div class="container">
-						<div class="row main-row">
-							<div class="col-12">
-								<section>			
-
 <p>Install on Windows 3.5 Advanced Server, in a Virtual Machine.</p>
 
 <p>Building</p>
@@ -24,28 +13,24 @@
 
 <p>Then do the following steps:</p>
 
-    <p>Download the NT 3.5's source code and extract it into C:\NT. Otherwise it will won't binplace items and cause some errors.
-    Download the patches with this link: <a href="https://drive.google.com/file/d/19FJj26Scdz3I3hx6mms7rBYNROX9UvKs/view?usp=drive_link">3.5 Patch Files</a> and extract the NT folder onto the source code folder. Click Yes and replace all files.
-    Open Command Prompt, switch to the C:\NT and write attrib -r -h * /s /d for removing attributes. If you're on Windows XP and newer, just uncheck "Read-only" for folder.
-    Then write public\tools\razzle
-    If it will ask for a file placing, choose "F". It copies a file from ntx86bld folder.
-    You're done!</p>
+<p>Download the NT 3.5's source code and extract it into C:\NT. Otherwise it will won't binplace items and cause some errors. Download the patches with this link: <a href="https://drive.google.com/file/d/19FJj26Scdz3I3hx6mms7rBYNROX9UvKs/view?usp=drive_link">3.5 Patch Files</a> and extract the NT folder onto the source code folder. Click Yes and replace all files.
+
+Open Command Prompt, switch to the C:\NT and write attrib -r -h * /s /d for removing attributes. If you're on Windows XP and newer, just uncheck "Read-only" for folder.Then write public\tools\razzle If it will ask for a file placing, choose "F". It copies a file from ntx86bld folder.
+
+You're done!</p>
 
 <p>Note that installations of Visual Studio are NOT recommended, because they will cause build problems.</p>
 
-<p>Changelog</p>
-<p>What was changed?</p>
-
-    <p>Razzle was edited for supporting any users. Before that Razzle supported only pre-defined users on DEVELOPR folder (ntx86bld, alphachk and so on). Also added OAK\I386 into Path.
+<p>Razzle was edited for supporting any users. Before that Razzle supported only pre-defined users on DEVELOPR folder (ntx86bld, alphachk and so on). Also added OAK\I386 into Path.
     Most of tools need for compilation were compiled with help of NT 3.5 612 build's SDK tools and NT 3.51's DDK tools. The compilated files were replaced the temporary ones.
     Some headers were partially fixed, need for compilation. In result, most of components are starting to compile.
     Fixed the encryption files issue, by porting them from OpenNT source code. Only missing encryption is CBC, but it compiles without that.</p>
 
 <p>Current Issues</p>
 
-    <p>At this moment, not all components of WINDOWS folder can be compiled. The wingdip.h file should be replaced and/or fixed with working one.
-    When compiling WINDBG folder, it pops up an error of undefined function export.
-    Some folders, containing custom compilers (for example ` CL.exe for DOS) cannot be compiled with main compiler.</p>
+<p>At this moment, not all components of WINDOWS folder can be compiled. The wingdip.h file should be replaced and/or fixed with working one.
+When compiling WINDBG folder, it pops up an error of undefined function export.
+Some folders, containing custom compilers (for example ` CL.exe for DOS) cannot be compiled with main compiler.</p>
 
 <p>In Public->TOOLS->RAZZLE.CMD</p>
 
