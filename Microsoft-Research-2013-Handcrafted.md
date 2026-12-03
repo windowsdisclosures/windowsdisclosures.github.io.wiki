@@ -20,7 +20,8 @@
  <li>   Hardware Developer Experience</li>
  <li>   Human Interaction Platform</li>
  <li>   Hyper-V</li>
- <li>   In Control of Your PC</li>
+ <li>In Control of Your PC</li>
+ <p>Git, SVN Mercurial</p>
 
  <li>   Kernel Platform</li>
  </p>Boo Kernel, Cosmic, Mach, Windows Research Kernel, Linux Kernel, XNU</p>
