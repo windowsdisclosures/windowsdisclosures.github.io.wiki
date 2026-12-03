@@ -4,4 +4,4 @@ by
 
 Jonathan R Moore
 
-![alt=octocat](https://github.com/windowsdisclosures/windowsdisclosures.github.io/blob/master/img/wiki.jpg)
+![alt=octocat](https://github.com/windowsdisclosures/windowsdisclosures.github.io/blob/master/img/Windows-10-Open-Source.png)
