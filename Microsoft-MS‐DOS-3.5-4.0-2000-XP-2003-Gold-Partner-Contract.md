@@ -182,6 +182,7 @@ For detailed steps, referring to the BuildingOnNonFreeBSD wiki is crucial
 <p><a href="https://archive.org/details/cdrom-4.4-bsdlite-2.0">FreeBSD Lite 1995</a></p>
 
 <p>The following was taken from my 2005 MSDN Library</p>
+
 <h2>Building on Microsoft Windows 2000</h2>
 <p>If you using Windows 2000 you need to set the USEUNSUPPORTEDOS=2195 for Windows 2000 SP4 and then run razzle</p>
 <pre>
@@ -555,6 +556,9 @@ Sign out and Sign in again. The 'For Testing Purposes' Watermark should now be r
 If you have this OPK CD, just add /WMI to the MKIMG command.</p>
 
 <p>To start migrating to Longhorn you need the 'Avalon' and 'Indigo' Tech Preview</p>
+
+<p>To start building Longhorn set OS_BUILDNUMBER to 3663</p>
+<p>Build Comctrl32 v6 to start out with</p>
 
 <p><a href="https://archive.org/details/longhorn-transformation-pack">Longhorn Transformation Pack</a>
 
