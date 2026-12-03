@@ -60,14 +60,14 @@ HP 9000 735 running HP-UX with the Common Desktop Environment (CDE)
 'Catch the wave' promotional mousepad for SVR4.2
 Sun Ultra 20 with Solaris 10</p>
 
-<p>System V Release 4.0 was announced on October 18, 1988[15] and was incorporated into a variety of commercial Unix products from early 1989 onwards.[5] A joint project of AT&T Unix System Laboratories and Sun Microsystems, it combined technology from:
+System V Release 4.0 was announced on October 18, 1988[15] and was incorporated into a variety of commercial Unix products from early 1989 onwards.[5] A joint project of AT&T Unix System Laboratories and Sun Microsystems, it combined technology from:
 
     SVR3
     4.3BSD
     Xenix
     SunOS
 
-<p>New features included:
+New features included:
 
     From BSD:
         TCP/IP support
@@ -90,7 +90,7 @@ Sun Ultra 20 with Solaris 10</p>
     Multi-National Language Support (MNLS)
     Better internationalization support
     An application binary interface (ABI) based on Executable and Linkable Format (ELF)
-    Support for standards such as POSIX and X/Open<p>
+    Support for standards such as POSIX and X/Open
 
 <p>Many companies licensed SVR4 and bundled it with computer systems such as workstations and network servers. SVR4 systems vendors included Atari (Atari System V), Commodore (Amiga Unix), Data General (DG/UX), Fujitsu (UXP/DS), Hitachi (HI-UX), Hewlett-Packard (HP-UX), NCR (Unix/NS), NEC (EWS-UX, UP-UX, UX/4800, SUPER-UX), OKI (OKI System V), Pyramid Technology (DC/OSx), SGI (IRIX), Siemens (SINIX), Sony (NEWS-OS), Sumitomo Electric Industries (SEIUX), and Sun Microsystems (Solaris) with illumos in the 2010s as the only open-source platform.</p>
 
