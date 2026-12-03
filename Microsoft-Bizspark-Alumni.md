@@ -1,4 +1,4 @@
-nstalling the Ensembl Data
+Installing the Ensembl Data
 
 The Ensembl data is provided on the [Ensembl FTP site](https://ftp.ensembl.org/pub) in the form of tab-delimited text files for importing into MySQL. Go to the appropriate release directory and then to 'mysql'.
 
@@ -14,30 +14,29 @@ You may optionally want to install the comparative genomics databases as well: e
 NB: The FTP site will ideally be laid out as described. If, however, for reasons of space or maintainability, files are not located as described then check the ftp site for README files which should explain where the data can be found.
 To install the Ensembl Data:
 
-    Download the directory in https://ftp.ensembl.org/pub/current_mysql for whatever organism you want to install.
-    Each table file is gzipped so unpack the data into working directories, keeping separate directories for each database.
+Download the directory in https://ftp.ensembl.org/pub/current_mysql for whatever organism you want to install.
+Each table file is gzipped so unpack the data into working directories, keeping separate directories for each database.
 
-    For each database you have downloaded, cd into the database directory and perform steps 3-5. For illustration, we will use homo_sapiens_core_116_38 as the database - you need to change this appropriately for each database you install. Remember, you also need to download and install the multi-species databases.
-    Start a MySQL console session (see the Installing MySQL section above if necessary) and issue the command:
+For each database you have downloaded, cd into the database directory and perform steps 3-5. For illustration, we will use homo_sapiens_core_116_38 as the database - you need to change this appropriately for each database you install. Remember, you also need to download and install the multi-species databases.
+Start a MySQL console session (see the Installing MySQL section above if necessary) and issue the command:
 
-    create database homo_sapiens_core_116_38;
+<pre>create database homo_sapiens_core_116_38;</pre>
 
-    Exit the console session, and issue the following command to run the ensembl SQL file, which should be in the directory where you unpacked the downloaded data. This creates the schema for the empty database you created in step 3.
+Exit the console session, and issue the following command to run the ensembl SQL file, which should be in the directory where you unpacked the downloaded data. This creates the schema for the empty database you created in step 3.
 
-    Note that we are using the example MySQL settings of /data/mysql as the install directory, and mysqldba as the database user. Note that here mysqldba is a MySQL account with file access to the database, which is not the same as a system user. See the MySQL documentation for instructions on creating/administering users.
+Note that we are using the example MySQL settings of /data/mysql as the install directory, and mysqldba as the database user. Note that here mysqldba is a MySQL account with file access to the database, which is not the same as a system user. See the MySQL documentation for instructions on creating/administering users.
 
-    /data/mysql/bin/mysql -u mysqldba homo_sapiens_core_116_38 < homo_sapiens_core_116_38.sql
+<pre>/data/mysql/bin/mysql -u mysqldba homo_sapiens_core_116_38 < homo_sapiens_core_116_38.sql</pre>
 
-    Load the data into the database structure you have just built with the following command.
+Load the data into the database structure you have just built with the following command.
 
-    /data/mysql/bin/mysqlimport -u mysqldba --fields-terminated-by='\t' --fields-escaped-by=\\ homo_sapiens_core_116_38 -L *.txt
+<pre>/data/mysql/bin/mysqlimport -u mysqldba --fields-terminated-by='\t' --fields-escaped-by=\\ homo_sapiens_core_116_38 -L *.txt</pre>
 
-    Note that owing to the nature of some of the data in Ensembl it has been necessary to escape the table fields when dumping the MySQL text files. Hence to import successfully, a field escape parameter needs to be specified when using mysqlimport
-    On MySQLv8 you may need to grant the
+Note that owing to the nature of some of the data in Ensembl it has been necessary to escape the table fields when dumping the MySQL text files. Hence to import successfully, a field escape parameter needs to be specified when using mysqlimport On MySQLv8 you may need to grant the
 
-    SESSION_VARIABLES_ADMIN
+<pre>SESSION_VARIABLES_ADMIN</pre>
 
-    privilege to the executing user to ensure the above commands work as expected
+privilege to the executing user to ensure the above commands work as expected
 
 You have now created and loaded the core Ensembl database for human.
 
