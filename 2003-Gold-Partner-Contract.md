@@ -46,13 +46,13 @@
 <li>Cross-Build Structure: Use tools/build/make.py or set TARGET (e.g., amd64) and TARGET_ARCH (e.g., amd64) environment variables.</li>
 <li>Toolchain: Utilize the in-tree LLVM/Clang by passing --bootstrap-toolchain to tools/build/make.py for a more reliable build compared to external GCC.
 <li>Build Process: Run make buildworld and make buildkernel within the Cygwin terminal.</li>
-
+</ul>
 Important Considerations:
 <ul>
 <li>Performance: Building on Cygwin can be slower than native FreeBSD.</li>
 <li>Alternatives: Using a virtual machine running FreeBSD directly is generally recommended for building FreeBSD to avoid compatibility issues.</li>
 <li>Toolchains: While you can use external GCC, it is often more complex, requiring specific cross-toolchain setup.</li>
-
+</ul>
 For detailed steps, referring to the BuildingOnNonFreeBSD wiki is crucial
 </p>
 
