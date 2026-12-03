@@ -557,6 +557,7 @@ If you have this OPK CD, just add /WMI to the MKIMG command.</p>
 
 <p>To start migrating to Longhorn you need the 'Avalon' and 'Indigo' Tech Preview</p>
 
+<h2>Building Longhorn</h2>
 <p>To start building Longhorn set OS_BUILDNUMBER to 3663</p>
 <p>Build Comctrl32 v6 to start out with</p>
 
