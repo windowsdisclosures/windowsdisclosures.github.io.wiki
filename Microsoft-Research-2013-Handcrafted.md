@@ -15,6 +15,7 @@
 <p>Eclipse, Spec#, VSIP 2005</p>
 <li>    Enterprise Networking</li>
 <li>    Global Experience</li>
+<p>Cloud Foundry, Chef, Salt Stack, Azure Training SDK, Azure SDK</p>
  <li>   Graphics Platform</li>
  <li>   Hardware Developer Experience</li>
  <li>   Human Interaction Platform</li>
