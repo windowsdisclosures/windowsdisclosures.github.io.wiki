@@ -4,70 +4,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 		<meta charset="utf-8" />
 		<title>Installing the RC1 version of Windows Vista and the August 2006 CTP release of Windows Server Code Name “Longhorn”</title>
-		<style>
-			body { font-family:'Times New Roman'; font-size:12pt }
-			h1, h2, h3, h4, p { margin:0pt }
-			li { margin-top:0pt; margin-bottom:0pt }
-			h1 { margin:12pt 0pt 3pt; text-align:left; page-break-after:avoid; widows:2; orphans:2; font-family:Arial; font-size:16pt; font-weight:bold }
-			h2 { margin:12pt 0pt 3pt; text-align:left; page-break-after:avoid; widows:2; orphans:2; font-family:'Segoe UI'; font-size:12pt; font-weight:bold; font-style:italic }
-			h3 { margin:12pt 0pt 3pt; text-align:left; page-break-after:avoid; widows:2; orphans:2; font-family:Arial; font-size:13pt; font-weight:bold }
-			h4 { margin:12pt 0pt 3pt; text-align:left; page-break-after:avoid; widows:2; orphans:2; font-size:14pt; font-weight:bold }
-			.AlertText { margin:3pt 0pt 3pt 18pt; text-align:left; line-height:13pt; widows:2; orphans:2; font-family:Verdana; font-size:10pt }
-			.BalloonText { margin-right:0pt; margin-left:0pt; text-align:left; widows:2; orphans:2; font-family:Tahoma; font-size:8pt }
-			.BulletedList1 { margin-right:0pt; margin-left:36pt; text-indent:-18pt; text-align:left; widows:2; orphans:2; font-family:'Segoe UI'; font-size:12pt }
-			.CommentSubject { margin-right:0pt; margin-left:0pt; text-align:left; widows:2; orphans:2; font-size:10pt; font-weight:bold }
-			.CommentText { margin-right:0pt; margin-left:0pt; text-align:left; widows:2; orphans:2; font-size:10pt }
-			.Footer { margin-right:0pt; margin-left:0pt; text-align:left; widows:2; orphans:2; font-size:12pt }
-			.Header { margin-right:0pt; margin-left:0pt; text-align:left; widows:2; orphans:2; font-size:12pt }
-			.ListParagraph { margin-right:0pt; margin-left:36pt; text-align:left; widows:2; orphans:2; font-size:12pt }
-			.NumberedList1 { margin:3pt 0pt 3pt 18pt; text-indent:-18pt; text-align:left; line-height:13pt; widows:2; orphans:2; font-family:Verdana; font-size:10pt; color:#000000 }
-			.NumberedList2 { margin:3pt 0pt 3pt 36pt; text-indent:-18pt; text-align:left; line-height:13pt; widows:2; orphans:2; font-family:Verdana; font-size:10pt; color:#000000 }
-			.StyleSegoeUILeft05 { margin-right:0pt; margin-left:18pt; text-align:left; widows:2; orphans:2; font-family:'Segoe UI'; font-size:12pt }
-			.TextinList1 { margin:3pt 0pt 3pt 18pt; text-align:left; line-height:13pt; widows:2; orphans:2; font-family:Verdana; font-size:10pt }
-			span.BalloonTextChar { widows:0; orphans:0; font-family:Tahoma; font-size:8pt }
-			span.BulletedList1Char { widows:0; orphans:0; font-family:'Segoe UI'; font-size:12pt }
-			span.CommentReference { widows:0; orphans:0; font-size:8pt }
-			span.CommentSubjectChar { widows:0; orphans:0; font-size:10pt; font-weight:bold }
-			span.CommentTextChar { widows:0; orphans:0; font-size:10pt }
-			span.DefaultParagraphFont { widows:0; orphans:0 }
-			span.FollowedHyperlink { widows:0; orphans:0; text-decoration:underline; color:#800080 }
-			span.FooterChar { widows:0; orphans:0; font-size:12pt }
-			span.HeaderChar { widows:0; orphans:0; font-size:12pt }
-			span.Heading1Char { widows:0; orphans:0; font-family:Arial; font-size:16pt; font-weight:bold }
-			span.Heading2Char { widows:0; orphans:0; font-family:'Segoe UI'; font-size:12pt; font-weight:bold; font-style:italic }
-			span.Heading3Char { widows:0; orphans:0; font-family:Cambria; font-size:13pt; font-weight:bold }
-			span.Heading4Char { widows:0; orphans:0; font-family:Calibri; font-size:14pt; font-weight:bold }
-			span.Hyperlink { widows:0; orphans:0; text-decoration:underline; color:#0000ff }
-			span.LabelEmbedded { widows:0; orphans:0; font-family:Verdana; font-size:10pt; font-weight:bold }
-			span.PageNumber { widows:0; orphans:0 }
-			span.Placeholder { widows:0; orphans:0; font-style:italic }
-			span.System { widows:0; orphans:0; font-weight:bold }
-			span.UI { widows:0; orphans:0; font-weight:bold; color:#808080 }
-@media (max-width: 900px) { 
-img { 
-   max-width: 100%;
-   height: auto;
-}
-
-.table-container {
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-}
-
-table {
-    width: 100%;
-    border-collapse: collapse;
-}
-
-td, th {
-    padding: 8px;
-    text-align: left;
-    border: 1px solid #ddd;
-}
-}	
-
-
-		</style>
+		
 	</head>
 	<body>
 		<div>
