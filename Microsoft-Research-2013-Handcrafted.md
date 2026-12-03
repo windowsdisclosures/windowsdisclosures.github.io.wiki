@@ -22,7 +22,7 @@
 <li>    Licensing and Deployment</li>
 
  <li>Media Platform</li>
- <p>Direct X SDK's, OpenGL from SGI</p>
+ <p>DirectX SDK's, OpenGL from SGI</p>
 
  <li>   Networking Core</li>
  <p>FreeBSD CVS Tree, and ISC</p> 
