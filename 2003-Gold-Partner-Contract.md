@@ -36,8 +36,6 @@
 <pre>./configure --prefix=/usr/local --target=i586-pc-interix</pre>
 
 <p>Please read the INSTALL file of each project for full directions.</p>
-
-
 <p>Building FreeBSD on Cygwin involves cross-compiling, as Cygwin acts as a POSIX emulation layer on Windows, not a native BSD environment. This requires configuring the build toolchain, using make.py or standard make with target architecture flags (TARGET/TARGET_ARCH), and ensuring necessary developer tools are installed within Cygwin.</p>
 <ul>
 <li>Key Steps for Building FreeBSD on Cygwin:</li>
@@ -61,8 +59,6 @@ For detailed steps, referring to the BuildingOnNonFreeBSD wiki is crucial
 <pre>MAKEOBJDIRPREFIX=/usr/obj ./tools/build/make.py --cross-toolchain=gcc-core -DWITH_FOO TARGET=amd64 TARGET_ARCH=amd64</pre>
 
 <p><a href="https://www.opengroup.org/openbrand/register/">Registered UNIX Products</a></p>
-
-<p><a href="../pdf/UNIX/walli.pdf">OpenNT</a></p>
 
 <p><a href="https://archive.org/details/cdrom-4.4-bsdlite-2.0">FreeBSD Lite 1995</a></p>
 
@@ -117,15 +113,15 @@ call :InstallUrt</pre>
 
 <p>The Offical Build Number of the XP/2003 leak or SSILP if the truth be known; source is 5.1.2535.0 is revision 6000 the same as the 2009 Embedded RTM.</p>
 
-<p>This revision does not come with sdinit.cmd the source depot initalization script, so therefore source depot might not be fuctional. You may read razzle.cmd for further details.</p>
+<p>This revision does not come with sdinit.cmd the source depot initialization script, so therefore source depot might not be functional. You may read razzle.cmd for further details.</p>
 
 <p>You might also need Cygnus-2.7.2-970404 for XP/2003</p>
 
-<p>You might want to cache sorceware.org and have a cache or Code Plex from the internet archive.</p>
+<p>You might want to cache sourceware.org and have a cache or Code Plex from the internet archive.</p>
 
 <p>Go to Active State and my buy Perl 5.28 installer for enterprise.</p>
 
-<h3>Setting up Windows Server 2003</h3>
+<h2>Setting up Windows Server 2003</h2>
 
 <p>If you need to use 'expand /r' to X:\ENGLISH\WIN2003\ENT\I386\* D:\binaries.x86fre from a retail DVD.</p>
 
@@ -140,7 +136,7 @@ call :InstallUrt</pre>
 </ul>
 <h2>Setting up the folder shares</h2>
 <p>depot,fxdev,retail,vsbuilt,symbols,vs,debug,xpclient,sdkdrop</p>
-<h3>Setting up VSBUILT</h3>
+<h2>Setting up VSBUILT</h2>
 
 <p>Use my 2000 Lab03_n as a buffer lab as a XP/2003 guide</p>
 
