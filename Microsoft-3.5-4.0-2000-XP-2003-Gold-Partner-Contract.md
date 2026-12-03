@@ -31,7 +31,7 @@
 
 <p>Download the build disk. Create a new virtual machine using your favorite emulator or hypervisor. Add a floppy drive, load the build disk. Start the virtual machine (it should boot from the build disk). Check the filenames using the DIR command and it should return: Type in MK <FILENAME> to assemble that particular component or MK ALL to assemble everything. Once you have everything assembled, type in DIR *.COM and DIR *.SYS to see the executable produced, it should be similar to:You have done it! You can now copy those executable to another disk or extract them or run them!</p>
 
-<p>Install on Windows 3.5 Advanced Server, in a Virtual Machine.</p>
+<h2>Install on Windows 3.5 Advanced Server, in a Virtual Machine.</h2>
 
 <p>Building</p>
 
