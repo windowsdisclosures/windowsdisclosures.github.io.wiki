@@ -146,10 +146,12 @@ The 'lib' files are in the 'NT' public sdk and ddk directories.</p>
 	<p>To build indiviual tools and the IDW slowly build the zlib library first. IN the ZTOOLS directory.</p>				
 	<pre>build -cz</pre>
 
-		<p>To build your Symbol CD do what is below</p>
-		<pre>set OFFICAL_BUILD_MACHINE=PRIMARY</pre>				
+	<p>To build your Symbol CD do what is below Your Symbol CD Folder is in the build directory at the root</p>	
+		<pre>set OFFICAL_BUILD_MACHINE=PRIMARY</pre>	
+			
 		<pre>tools\postbuildscripts\symbolcd.cmd</pre>
-		<p>Your Symbol CD Folder is in the build directory at the root</p>
+
+	
 				
 	
 
