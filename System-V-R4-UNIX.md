@@ -2,13 +2,13 @@
 
 <p>Unix System V (pronounced: "System Five") is one of the first commercial versions of the Unix operating system. It was originally developed by AT&T and first released in 1983. Four major versions of System V were released, numbered 1, 2, 3, and 4. System V Release 4 (SVR4) was commercially the most successful version, being the result of an effort, marketed as Unix System Unification, which solicited the collaboration of the major Unix vendors. It was the source of several common commercial Unix features. System V is sometimes abbreviated to SysV.</p>
 
-<pre>As of 2021, the AT&T-derived Unix market is divided between four System V variants: IBM's AIX, Hewlett Packard Enterprise's HP-UX and Oracle's Solaris,[2] plus the free-software illumos forked from OpenSolaris.
+<p>As of 2021, the AT&T-derived Unix market is divided between four System V variants: IBM's AIX, Hewlett Packard Enterprise's HP-UX and Oracle's Solaris,[2] plus the free-software illumos forked from OpenSolaris.
 Overview
 Introduction
 Unix history tree
 AT&T System V license plate
 UNIX System V Release 1 on SIMH (PDP-11)
-UNIX System V Release 1 on SIMH (PDP-11)</pre>
+UNIX System V Release 1 on SIMH (PDP-11)</p>
 
 <p>System V was the successor to 1982's UNIX System III. While AT&T developed and sold hardware that ran System V, most customers ran a version from a reseller, based on AT&T's reference implementation. A standards document called the System V Interface Definition outlined the default features and behavior of implementations.
 AT&T support</p>
