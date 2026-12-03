@@ -4,7 +4,7 @@ by
 
 Jonathan R Moore
 
-[Gold_Partner.jpg](https://github.com/windowsdisclosures/windowsdisclosures.github.io/blob/master/img/Gold_Partner.jpg)
+![Gold_Partner](https://github.com/windowsdisclosures/windowsdisclosures.github.io/blob/master/img/Gold_Partner.jpg)
 
 
 Including for Premier Support including postmortem and incidents including the actress Anne Hathaway.
