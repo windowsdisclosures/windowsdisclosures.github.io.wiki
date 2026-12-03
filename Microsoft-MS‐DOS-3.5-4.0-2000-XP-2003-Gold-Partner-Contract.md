@@ -563,6 +563,15 @@ If you have this OPK CD, just add /WMI to the MKIMG command.</p>
 
 <p><a href="https://archive.org/details/longhorn-transformation-pack">Longhorn Transformation Pack</a>
 
+<h2>Going Public</h2>
+<p>We need to go over the money a little you need to turn intangables into cash with a income statement and the startup contract for small business founders get $10 million tax free witht he 1202 tx exclusion. From perpetual licensing. Accoding to Forreseter reasech and Jay Forester from 1973 and Bill Gates. $8K a paid licence.</p>
+
+<p>To begin a new project in college, work in the public->internal directory start in the SDKTOOLS We used Detiel in college. You might want the 6th Edtion. The later editions are kinda weak.</p>
+
+<p>It's a good idea to compress a copy of the INTERNEL Directory before you start building projects. You might want to start with building Detours 1.5 and intalling Office 97 Professional to read and make powerpoints.</p>
+
+<p>You might also want to start with nasm and masm; masm is more original</p>
+
 <h2>Microsoft Windows 8.0/8.1</h2>
 <ul>
 <li> App Compatibility and Device Compatibility</li>
