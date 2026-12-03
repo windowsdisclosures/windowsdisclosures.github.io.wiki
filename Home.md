@@ -4,7 +4,7 @@ by
 
 Jonathan R Moore
 
-![alt=octocat](https://github.com/windowsdisclosures/windowsdisclosures.github.io/blob/master/img/Windows-10-Open-Source.png)
+![alt=octocat](https://github.com/windowsdisclosures/windowsdisclosures.github.io/blob/master/img/4b900a74-e2d9-4837-b9a4-9e828752716b.jpg)
 
 Paid for Premier Support including postmordium and incidents including the actress Anne Hathaway.
 
