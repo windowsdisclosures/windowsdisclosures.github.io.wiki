@@ -47,3 +47,5 @@ NB MySQL needs quite a lot of temporary space to load the databases. It is quite
 GO data
 
 The Ensembl ftp site now includes a copy of the GO database as ensembl_go_116. Install this if you want local GO information.
+
+Had Premier Support Help Me with the Microsoft SQL SISS Project
