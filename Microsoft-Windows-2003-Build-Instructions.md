@@ -12,7 +12,7 @@
 
 <h2>Internal Developer Server or Workstation for Windows Server 2000/2003</h2>
 
-<p>You need a 600 gigabyte virtual machine to complete this tutorial. Windows 10 Enterprise LTSC 2019. In support until 2029, please check product lifecycle. You need to Use Hyper-V as on Windows 11 24H2.</p>
+<p>You need a 600 gigabyte virtual machine to complete this tutorial. Windows 10 Enterprise LTSC 2019. In support until 2029, please check product lifecycle. You need to Use Hyper-V as of Windows 11 24H2.</p>
 <p>I'm still reading all on the XP/2003 Batch files for all the shares and source depot views. You need Partition Magic for XP from Win World or make you two partitions a build drive and your C Drive at the beginning of Setup on XP/2003.</p>
 <p>The Original Code Center Premium Site had a Site had a Source Directory. Put your Windows SDK's, DDK's, OPK's, AIK's in eack corresponding version from Windows 1.0 to 2022. Until Russia hacks Code Center Premium some more. Or until Microsoft gives Sphinx Logic's Founder a MVP for Building XP/2003. We are taking courses in ethical hacking.</p>
 
