@@ -30,7 +30,8 @@ Note that we are using the example MySQL settings of /data/mysql as the install 
 
 Load the data into the database structure you have just built with the following command.
 
-<pre>/data/mysql/bin/mysqlimport -u mysqldba --fields-terminated-by='\t' --fields-escaped-by=\\ homo_sapiens_core_116_38 -L *.txt</pre>
+<pre>/data/mysql/bin/mysqlimport -u mysqldba --fields-terminated-by='\t'</pre>
+<pre> --fields-escaped-by=\\ homo_sapiens_core_116_38 -L *.txt</pre>
 
 Note that owing to the nature of some of the data in Ensembl it has been necessary to escape the table fields when dumping the MySQL text files. Hence to import successfully, a field escape parameter needs to be specified when using mysqlimport On MySQLv8 you may need to grant the
 
