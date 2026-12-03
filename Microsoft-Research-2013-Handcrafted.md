@@ -12,7 +12,7 @@
 <p>Gasalt<p>
 <li>    Engineer Desktop</li>
 <li>    Engineering System</li>
-<p>Eclipse, Spec#, VSIP 2005</p>
+<p>Eclipse, Sharpen, Spec#, VSIP 2005</p>
 <li>    Enterprise Networking</li>
 <li>    Global Experience</li>
 <p>Cloud Foundry, Chef, Salt Stack, Azure Training SDK, Azure SDK</p>
