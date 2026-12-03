@@ -22,6 +22,7 @@
  <li>   Hyper-V</li>
  <li>   In Control of Your PC</li>
  <li>   Kernel Platform</li>
+ </p>Boo Kernel, Cosmic, Mach, Windows Research Kernel, Linux Kernel, XNU</p>
 <li>    Licensing and Deployment</li>
 
  <li>Media Platform</li>
