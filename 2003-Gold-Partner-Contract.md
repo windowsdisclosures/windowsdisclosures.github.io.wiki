@@ -27,8 +27,6 @@
 <a href="https://www.netbsd.org/docs/pkgsrc/using.html">Using pkgsrc</a>
 <p>Pay close attention to the fetching distfiles headline/anchor ftp if you wish. Please donate the netbsd.</p>
 
-<img src="../psd/source/VMS.png" class="center" width="500" height="550">/>
-
 <p>NetBSD supports Microsoft Windows Interix as of 2004</p>
 
 <p>In the SUA documentation it does say MSDEV or VC98 in it use Visual Studio 4.0 or 6.0 with SUA or SFU 3.5.</p>
