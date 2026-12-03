@@ -1,1 +1,1 @@
-![alt=octocat](https://github.com/windowsdisclosures/windowsdisclosures.github.io/blob/main/img/wiki.jpg)
+![alt=octocat](https://github.com/windowsdisclosures/windowsdisclosures.github.io/blob/master/img/wiki.jpg)
