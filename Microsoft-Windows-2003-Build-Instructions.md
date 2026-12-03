@@ -138,10 +138,20 @@ The 'lib' files are in the 'NT' public sdk and ddk directories.</p>
 
 <pre>run envvs.cmd The default background is green.</pre>
 
-<img src="../psd/source/VirtualBox_Windows Server 2003 32-bit_15_11_2023_07_42_46.png" alt="Windows VS ENV" width="600" height="300">
+<section>
+<h2>Building the Windows 2003 IDW or Internal SDK, Build Tools, Debugging tools and Symbol CD
+</h2>
+				<p>To build the IDW or internal SDK follow these steps</p>
+				<p>CD or change directory to the %NTROOT%\sdktools. Notice the project.mk file.</p>
+				<p>To build indiviual tools and the IDW slowly build the zlib library first. IN the ZTOOLS directory.</p>				
+				<pre>build -cz</pre>
 
-<h2>Building the Internal IDW</h2>
-<a href="symbols.html">Building the Internal IDW SDK</a>
+				<p>To build your Symbol CD do what is below</p>
+				<pre>set OFFICAL_BUILD_MACHINE=PRIMARY</pre>				
+				<pre>tools\postbuildscripts\symbolcd.cmd</pre>
+				<p>Your Symbol CD Folder is in the build directory at the root</p>
+				
+								</section>
 
 <pre>Build or find xcopy and findstr from the RTM DVD and place on path</pre>
 <p>Setting the Path:</p>
