@@ -67,7 +67,7 @@ Sun Ultra 20 with Solaris 10</p>
     Xenix
     SunOS
 
-<pre>New features included:
+<p>New features included:
 
     From BSD:
         TCP/IP support
@@ -90,7 +90,7 @@ Sun Ultra 20 with Solaris 10</p>
     Multi-National Language Support (MNLS)
     Better internationalization support
     An application binary interface (ABI) based on Executable and Linkable Format (ELF)
-    Support for standards such as POSIX and X/Open<pre>
+    Support for standards such as POSIX and X/Open<p>
 
 <p>Many companies licensed SVR4 and bundled it with computer systems such as workstations and network servers. SVR4 systems vendors included Atari (Atari System V), Commodore (Amiga Unix), Data General (DG/UX), Fujitsu (UXP/DS), Hitachi (HI-UX), Hewlett-Packard (HP-UX), NCR (Unix/NS), NEC (EWS-UX, UP-UX, UX/4800, SUPER-UX), OKI (OKI System V), Pyramid Technology (DC/OSx), SGI (IRIX), Siemens (SINIX), Sony (NEWS-OS), Sumitomo Electric Industries (SEIUX), and Sun Microsystems (Solaris) with illumos in the 2010s as the only open-source platform.</p>
 
@@ -140,8 +140,8 @@ System V and the Unix market</p>
 
 <p>In a November 2015 survey of the top 500 supercomputers, Unix was used by only 1.2% (all running IBM AIX), while Linux was used by 98.8%; the same survey in November 2017 reports 100% of them using Linux.</p>
 
-<pre>System V derivatives continued to be deployed on some proprietary server platforms. The principal variants of System V that remain in commercial use are AIX (IBM), Solaris (Oracle), and HP-UX (HP). According to a study done by IDC, in 2012 the worldwide Unix market was divided between IBM (56%), Oracle (19.2%), and HP (18.6%). No other commercial Unix vendor had more than 2% of the market.[2] Industry analysts generally characterize proprietary Unix as having entered a period of slow but permanent decline.[33]
+<p>System V derivatives continued to be deployed on some proprietary server platforms. The principal variants of System V that remain in commercial use are AIX (IBM), Solaris (Oracle), and HP-UX (HP). According to a study done by IDC, in 2012 the worldwide Unix market was divided between IBM (56%), Oracle (19.2%), and HP (18.6%). No other commercial Unix vendor had more than 2% of the market.[2] Industry analysts generally characterize proprietary Unix as having entered a period of slow but permanent decline.[33]
 OpenSolaris and illumos distributions
-The MATE desktop on OpenIndiana, an SVR4 derivative</pre>
+The MATE desktop on OpenIndiana, an SVR4 derivative</p>
 
 <p>OpenSolaris and its derivatives are the only SVR4 descendants that are open-source software. Core system software continues to be developed as illumos used in illumos distributions such as SmartOS, Omniosce, OpenIndiana and others.</p> 
