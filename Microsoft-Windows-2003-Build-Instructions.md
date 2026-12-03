@@ -18,7 +18,7 @@
 
 <p>In Windows 11 edit Razzle to not install the URT</p>
 
-<pre>set PROCESSOR_ARCHITECTURE=x86</p>
+<pre>set PROCESSOR_ARCHITECTURE=x86</pre>
 
 <h3>Microsoft UNIX Code Migration Guide</h3>
 
