@@ -56,8 +56,9 @@ Important Considerations:
 For detailed steps, referring to the BuildingOnNonFreeBSD wiki is crucial
 </p>
 
-<pre>export XCC=x86_64-w64-mingw32 XCXX=x86_64-w64-mingw32 XCPP=x86_64-w64-mingw32 XLD=x86_64-w64-mingw32
-MAKEOBJDIRPREFIX=/usr/obj ./tools/build/make.py --cross-toolchain=gcc-core -DWITH_FOO TARGET=amd64 TARGET_ARCH=amd64</pre>
+<pre>export XCC=x86_64-w64-mingw32 XCXX=x86_64-w64-mingw32 XCPP=x86_64-w64-mingw32 XLD=x86_64-w64-mingw32</pre>
+
+<pre>MAKEOBJDIRPREFIX=/usr/obj ./tools/build/make.py --cross-toolchain=gcc-core -DWITH_FOO TARGET=amd64 TARGET_ARCH=amd64</pre>
 
 <p><a href="https://www.opengroup.org/openbrand/register/">Registered UNIX Products</a></p>
 
@@ -66,9 +67,8 @@ MAKEOBJDIRPREFIX=/usr/obj ./tools/build/make.py --cross-toolchain=gcc-core -DWIT
 <p><a href="https://archive.org/details/cdrom-4.4-bsdlite-2.0">FreeBSD Lite 1995</a></p>
 
 <p>The following was taken from my 2005 MSDN Library</p>
-
-
-<h2>If you using Windows 2000 you need to set the USEUNSUPPORTEDOS=2195 for Windows 2000 SP4 and then run razzle</h2>
+<h2>Building on Mindosoft Windows 2000</h2>
+<p>If you using Windows 2000 you need to set the USEUNSUPPORTEDOS=2195 for Windows 2000 SP4 and then run razzle</p>
 <pre>
 @rem
 @rem the script engines write some keys that cause signing errors during postbuild
