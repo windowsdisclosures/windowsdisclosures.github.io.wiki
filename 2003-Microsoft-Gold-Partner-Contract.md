@@ -243,10 +243,10 @@ on Windows 10
 
 <p>Windows NT, Windows 95, and Windows 98 support a variety of networking functions. The set of Net functions provide additional capability not covered by other networking functions. In addition, you may use these functions to monitor and administer OS/2-based LAN Manager servers</p>
 
-	<pre>Copy the NT\net directory to Lab02. The Network Stack or Lab will build without error in the Vitrual Lab. 
-     You might have issues in the Pysical Lab</pre>		
-	<pre>build -cz</pre>
-	<pre>delobj.cmd to clean the source tree</pre>	
+<p>Copy the NT\net directory to Lab02. The Network Stack or Lab will build without error in the Virtual Lab.You might have issues in the Physical Lab</p>		
+<pre>build -cz</pre>
+<pre>delobj.cmd to clean the source tree</pre>	
+
 <h2>Lab03: Server</h2>
 	<pre>Copy the Entire Server folder from nt5src.7z to Lab03</pre>
 	<pre>The entire Server build should build with about 20 shipping errors and take about 6 hrs for a free build and 12 hrs for a checked.</pre>
@@ -352,9 +352,7 @@ If you want to wait 6 to 12 hours for a new clean build you'll type this:
 
 <p>Open a command prompt.</p>
 
-<p>To build the .NET Framework you need to run the post build script mknetfxcab.cmd after a complete build from a razzle window.</p>
-
-<img src="../screen/VirtualBox_Microsoft Windows XP 32-bit_12_01_2026_18_56_21.png" alt="Windows VS ENV" width="600" height="300">
+<p>To build the .NET Framework you need to run the post build script <pre>mknetfxcab.cmd</pre> after a complete build from a razzle window.</p>
 
 <pre>Template for the postbuild scripts:
 SD Location: %sdxroot%\tools\postbuildscripts
