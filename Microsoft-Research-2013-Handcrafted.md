@@ -21,8 +21,10 @@
  <li>   Human Interaction Platform</li>
  <li>   Hyper-V</li>
  <li>   In Control of Your PC</li>
+
  <li>   Kernel Platform</li>
  </p>Boo Kernel, Cosmic, Mach, Windows Research Kernel, Linux Kernel, XNU</p>
+
 <li>    Licensing and Deployment</li>
 
  <li>Media Platform</li>
@@ -32,7 +34,10 @@
  <p>FreeBSD CVS Tree, Apple Talk, and ISC</p> 
 
 <li>    Performance</li>
-<li>    Presentation and Composition</li>
+
+<li>Presentation and Composition</li>
+<p>Chat, WPF, .Net Framework Reference Source</p>
+
 <li>    Reliability, Security, and Privacy</li>
 <li>    Runtime Experience</li>
 <li>    Search, View, and Command</li>
