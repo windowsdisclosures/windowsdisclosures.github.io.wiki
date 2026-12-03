@@ -248,20 +248,18 @@ on Windows 10
 <pre>delobj.cmd to clean the source tree</pre>	
 
 <h2>Lab03: Server</h2>
-	<pre>Copy the Entire Server folder from nt5src.7z to Lab03</pre>
-	<pre>The entire Server build should build with about 20 shipping errors and take about 6 hrs for a free build and 12 hrs for a checked.</pre>
-	<pre>build -cz</pre>
-	<pre>delobj.cmd to clean the source tree</pre>
+<p>Copy the Entire Server folder from nt5src.7z to Lab03</p>
+<p>The entire Server build should build with about 20 shipping errors and take about 6 hrs for a free build and 12 hrs for a checked.</p>
+<pre>build -cz</pre>
+<pre>delobj.cmd to clean the source tree</pre>
 <h2>Lab04: Terminal Services</h2>
-	<pre>Copy NT\termsrv directory to Lab04. The Terminal Services Stack should build without error in the Virtual Lab.
-	     You might have issues in the Physical Lab.
-	</pre>
-	<pre>build -cz</pre>
-	<pre>delobj.cmd to clean the source tree</pre>
+<p>Copy NT\termsrv directory to Lab04. The Terminal Services Stack should build without error in the Virtual Lab. You might have issues in the Physical Lab.</p>
+<pre>build -cz</pre>
+<pre>delobj.cmd to clean the source tree</pre>
 
 <h2>Lab05: The Component Object Model Stack Including the Common Language Infrastructure</h2>
-<p>The Component Object Model
-The Component Object Model (COM) is a platform-independent, distributed, object-oriented, system for creating binary software components that can interact. COM is the foundation technology for Microsoft's OLE (compound documents), ActiveX (internet enabled components), as well as others.</p>
+
+<p>The Component Object Model The Component Object Model (COM) is a platform-independent, distributed, object-oriented, system for creating binary software components that can interact. COM is the foundation technology for Microsoft's OLE (compound documents), ActiveX (internet enabled components), as well as others.</p>
 
 <p>To understand COM (and therefore all COM-based technologies), it is crucial to bear in mind that it is not an object-oriented language, but a standard. Nor does COM specify how an application should be structured. Language, structure, and implementation details are left to the application programmer. COM does specify an object model and programming requirements that enable COM objects (also called COM components, or sometimes simply objects) to interact with other objects. These objects can be within a single process, in other processes, even on remote machines. They can have been written in other languages, and may be structurally quite dissimilar. That is why COM is referred to as a binary standard - it is a standard that applies after a program has been translated to binary machine code.</p>
 
