@@ -51,7 +51,7 @@ Important Considerations:
 <ul>
 <li>Performance: Building on Cygwin can be slower than native FreeBSD.</li>
 <li>Alternatives: Using a virtual machine running FreeBSD directly is generally recommended for building FreeBSD to avoid compatibility issues.</li>
-</li>Toolchains: While you can use external GCC, it is often more complex, requiring specific cross-toolchain setup.</li>
+<li>Toolchains: While you can use external GCC, it is often more complex, requiring specific cross-toolchain setup.</li>
 
 For detailed steps, referring to the BuildingOnNonFreeBSD wiki is crucial
 </p>
