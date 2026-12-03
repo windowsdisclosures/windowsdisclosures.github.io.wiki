@@ -67,7 +67,7 @@ For detailed steps, referring to the BuildingOnNonFreeBSD wiki is crucial
 <p><a href="https://archive.org/details/cdrom-4.4-bsdlite-2.0">FreeBSD Lite 1995</a></p>
 
 <p>The following was taken from my 2005 MSDN Library</p>
-<h2>Building on Mindosoft Windows 2000</h2>
+<h2>Building on Microsoft Windows 2000</h2>
 <p>If you using Windows 2000 you need to set the USEUNSUPPORTEDOS=2195 for Windows 2000 SP4 and then run razzle</p>
 <pre>
 @rem
