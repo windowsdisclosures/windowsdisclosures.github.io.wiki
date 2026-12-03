@@ -20,11 +20,11 @@
 
 <pre>set PROCESSOR_ARCHITECTURE=x86</pre>
 
-<h3>Microsoft UNIX Code Migration Guide</h3>
+<h2>Microsoft UNIX Code Migration Guide</h2>
 
 <h3><a href="interix.html">Setting up Interix</a></h3>
 
-<h3>If you using Windows 2000 you need to set the USEUNSUPPORTEDOS=2195 for Windows 2000 SP4 and then run razzle</h3>
+<h2If you using Windows 2000 you need to set the USEUNSUPPORTEDOS=2195 for Windows 2000 SP4 and then run razzle</h2>
 <pre>
 @rem
 @rem the script engines write some keys that cause signing errors during postbuild
