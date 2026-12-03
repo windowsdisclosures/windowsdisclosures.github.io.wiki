@@ -232,9 +232,9 @@ on Windows 10
 	The PCI codes you can use now a days in 2024 is Linux and you might want to remove some of the cheap hardware.</p>
 
 <h2>Lab01: Base Services</h2>
-<pre>Copy the base\ntos directory and all of it's files to Lab01 it might be a virtual lab in source depot and it is a physical lab.</pre>
-<pre>CD to base\busdrv\isapnp and use the message compiler to generate 'message.h'</pre>
-<pre>Make pcicodes.h using the message compiler too. This file goes in base\busdrv\pci</pre>
+<p>Copy the base\ntos directory and all of it's files to Lab01 it might be a virtual lab in source depot and it is a physical lab.</p>
+<p>CD to base\busdrv\isapnp and use the message compiler to generate 'message.h'</p>
+<p>Make pcicodes.h using the message compiler too. This file goes in base\busdrv\pci</p>
 <pre>build -cz </pre> 
 <pre>delobj.cmd to clean the source tree</pre>	
 
