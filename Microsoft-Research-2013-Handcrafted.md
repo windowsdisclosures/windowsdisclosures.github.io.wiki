@@ -41,31 +41,6 @@
   <li>  Windows Update</li>
   <li>  Wireless and Networking services</li>
  <li>   XAML</li>
-
-<li>fbl_eeap - Ecosystem Fundamentals</li>
-<li>fbl_srv_wdacxml - Windows Data Access Components XML</li>
-<li>fbl_core1_kernel_cptx</li>
-<li>fbl_system_licensing</li>
-<li>fbl_refactor_dev</li>
-<li>fbl_multimedia_media</li>
-<li>fbl_shell_dex</li>
-<li>fbl_find_dev</li>
-<li>fbl_wlk_dtmse</li>
-<li>fbl_srv_powershell_ctp</li>
-<li>fbl_dox_dev_ihvs</li>
-<li>fbl_kernel_platarch</li>
 <li>fbl_tools_phoenix</li>
-<li>fbl_fun_diag_dev</li>
-<li>fbl_wexparteners_mc</li>
-<li>fbl_security_bugfix</li>
-<li>fbl_fun_global_m1</li>
-<li>fbl_dgt_dev2</li>
-<li>fbl_uiplat_dev1</li>
-<li>fbl_net_eoc</li>
-<li>fbl_whenet_devbugfix</li>
-<li>sbl_srv_cluster</li>
-<li>fbl_kernel_vm_dev</li>
-<li>fbl_deployment_bugfix</li>
-<li>fbl_uex</li>
-<li>sbl_srv_cluster</li>
-</ul>
+<li>fbl_system_licensing</li>
+
