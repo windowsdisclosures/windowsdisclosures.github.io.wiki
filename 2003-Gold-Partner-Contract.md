@@ -37,16 +37,15 @@
 
 <p>Please read the INSTALL file of each project for full directions.</p>
 
-<p>
-Building FreeBSD on Cygwin
-involves cross-compiling, as Cygwin acts as a POSIX emulation layer on Windows, not a native BSD environment. This requires configuring the build toolchain, using make.py or standard make with target architecture flags (TARGET/TARGET_ARCH), and ensuring necessary developer tools are installed within Cygwin. 
-Key Steps for Building FreeBSD on Cygwin:
 
-    Prepare Environment: Install Cygwin with essential build tools: git, make, gcc-core, gcc-g++, binutils, and python3.
-    Obtain Source: Clone the FreeBSD source repository (e.g., stable/14) using Git.
-    Cross-Build Structure: Use tools/build/make.py or set TARGET (e.g., amd64) and TARGET_ARCH (e.g., amd64) environment variables.
-    Toolchain: Utilize the in-tree LLVM/Clang by passing --bootstrap-toolchain to tools/build/make.py for a more reliable build compared to external GCC.
-    Build Process: Run make buildworld and make buildkernel within the Cygwin terminal. 
+<p>Building FreeBSD on Cygwin involves cross-compiling, as Cygwin acts as a POSIX emulation layer on Windows, not a native BSD environment. This requires configuring the build toolchain, using make.py or standard make with target architecture flags (TARGET/TARGET_ARCH), and ensuring necessary developer tools are installed within Cygwin.</p>
+<ul>
+<li>Key Steps for Building FreeBSD on Cygwin:</li>
+<li>Prepare Environment: Install Cygwin with essential build tools: git, make, gcc-core, gcc-g++, binutils, and python3.</li>
+<li>Obtain Source: Clone the FreeBSD source repository (e.g., stable/14) using Git.</li>
+<li>Cross-Build Structure: Use tools/build/make.py or set TARGET (e.g., amd64) and TARGET_ARCH (e.g., amd64) environment variables.</li>
+<li>Toolchain: Utilize the in-tree LLVM/Clang by passing --bootstrap-toolchain to tools/build/make.py for a more reliable build compared to external GCC.
+<li>Build Process: Run make buildworld and make buildkernel within the Cygwin terminal.</li>
 
 Important Considerations:
 
