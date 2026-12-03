@@ -1,12 +1,4 @@
-<!DOCTYPE html>
-<html lang="en-US">
-	<head>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-		<meta charset="utf-8" />
-		<title>Installing the RC1 version of Windows Vista and the August 2006 CTP release of Windows Server Code Name “Longhorn”</title>
 		
-	</head>
-	<body>
 		<div>
 			<h1 style="font-size:14pt">
 				<span style="font-family:'Segoe UI'">Installing Windows</span><span style="font-family:'Segoe UI'">&#xa0;</span><span style="font-family:'Segoe UI'">Vista</span>
