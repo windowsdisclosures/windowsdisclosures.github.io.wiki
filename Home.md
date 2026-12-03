@@ -1,1 +1,1 @@
-Welcome to the windowsdisclosures.github.io wiki!
+![[https://github.com/windowsdisclosures/windowsdisclosures.github.io/img/wiki.jpg|alt=octocat]]
