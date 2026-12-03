@@ -9,6 +9,7 @@
 <li>    Device Connectivity</li>
 <li>    Devices & Networking Experience</li>
 <li>    Ecosystem Fundamentals</li>
+<p>Gasalt<p>
 <li>    Engineer Desktop</li>
 <li>    Engineering System</li>
 <li>    Enterprise Networking</li>
