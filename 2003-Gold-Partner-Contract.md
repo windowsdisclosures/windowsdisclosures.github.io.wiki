@@ -21,8 +21,55 @@
 <pre>set PROCESSOR_ARCHITECTURE=x86</pre>
 
 <h2>Microsoft UNIX Code Migration Guide</h2>
+<p>Set your 'Home' path in Computer Management, Users->Administrator->Profile 'Home Path' and set the directory of the SFU or SUA home directory create a home and username directory.</p>
 
-<h3><a href="interix.html">Setting up Interix</a></h3>
+<a href="http://www.netbsd.org/docs/software/packages.html">NetBSD pkgsrc</a>
+<a href="https://www.netbsd.org/docs/pkgsrc/using.html">Using pkgsrc</a>
+<p>Pay close attention to the fetching distfiles headline/anchor ftp if you wish. Please donate the netbsd.</p>
+
+<img src="../psd/source/VMS.png" class="center" width="500" height="550">/>
+
+<p>NetBSD supports Microsoft Windows Interix as of 2004</p>
+
+<p>In the SUA documentation it does say MSDEV or VC98 in it use Visual Studio 4.0 or 6.0 with SUA or SFU 3.5.</p>
+
+<p>The configure line for interix is as follows:</p>
+
+<pre>./configure --prefix=/usr/local --target=i586-pc-interix</pre>
+
+<p>Please read the INSTALL file of each project for full directions.</p>
+
+<p>
+Building FreeBSD on Cygwin
+involves cross-compiling, as Cygwin acts as a POSIX emulation layer on Windows, not a native BSD environment. This requires configuring the build toolchain, using make.py or standard make with target architecture flags (TARGET/TARGET_ARCH), and ensuring necessary developer tools are installed within Cygwin. 
+Key Steps for Building FreeBSD on Cygwin:
+
+    Prepare Environment: Install Cygwin with essential build tools: git, make, gcc-core, gcc-g++, binutils, and python3.
+    Obtain Source: Clone the FreeBSD source repository (e.g., stable/14) using Git.
+    Cross-Build Structure: Use tools/build/make.py or set TARGET (e.g., amd64) and TARGET_ARCH (e.g., amd64) environment variables.
+    Toolchain: Utilize the in-tree LLVM/Clang by passing --bootstrap-toolchain to tools/build/make.py for a more reliable build compared to external GCC.
+    Build Process: Run make buildworld and make buildkernel within the Cygwin terminal. 
+
+Important Considerations:
+
+    Performance: Building on Cygwin can be slower than native FreeBSD.
+    Alternatives: Using a virtual machine running FreeBSD directly is generally recommended for building FreeBSD to avoid compatibility issues.
+    Toolchains: While you can use external GCC, it is often more complex, requiring specific cross-toolchain setup. 
+
+For detailed steps, referring to the BuildingOnNonFreeBSD wiki is crucial
+</p>
+
+<pre>export XCC=x86_64-w64-mingw32 XCXX=x86_64-w64-mingw32 XCPP=x86_64-w64-mingw32 XLD=x86_64-w64-mingw32
+MAKEOBJDIRPREFIX=/usr/obj ./tools/build/make.py --cross-toolchain=gcc-core -DWITH_FOO TARGET=amd64 TARGET_ARCH=amd64</pre>
+
+<p><a href="https://www.opengroup.org/openbrand/register/">Registered UNIX Products</a></p>
+
+<p><a href="../pdf/UNIX/walli.pdf">OpenNT</a></p>
+
+<p><a href="https://archive.org/details/cdrom-4.4-bsdlite-2.0">FreeBSD Lite 1995</a></p>
+
+<p>The following was taken from my 2005 MSDN Library</p>
+
 
 <h2>If you using Windows 2000 you need to set the USEUNSUPPORTEDOS=2195 for Windows 2000 SP4 and then run razzle</h2>
 <pre>
