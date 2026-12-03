@@ -16,7 +16,7 @@
 <p>I'm still reading all on the XP/2003 Batch files for all the shares and source depot views. You need Partition Magic for XP from Win World or make you two partitions a build drive and your C Drive at the beginning of Setup on XP/2003.</p>
 <p>The Original Code Center Premium Site had a Site had a Source Directory. Put your Windows SDK's, DDK's, OPK's, AIK's in eack corresponding version from Windows 1.0 to 2022. Or until Microsoft gives Sphinx Logic's Founder a MVP for Building XP/2003. We are aking courses in ethical hacking. There will be post on Microsoft's Code View.</p>
 
-<p>In Windows 11 edit Razzle to not install the URT</p>
+<p>In Windows 11 edit Razzle do not install the URT</p>
 
 <pre>set PROCESSOR_ARCHITECTURE=x86</pre>
 
