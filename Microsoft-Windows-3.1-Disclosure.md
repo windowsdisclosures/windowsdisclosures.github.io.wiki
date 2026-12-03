@@ -22,11 +22,6 @@ Stacker is a registered trademark of STAC Electronics.
 Norton Anti-Virus is a registered trademark of Symantec Corporation.
 Zenith is a registered trademark of Zenith Electronics Corporation.
 
---------------------------------------------------------------------------
-
-SETUP.TXT
-=========
-
 This file contains information about problems that may occur while you are
 running Windows for Workgroups Setup or when you are using terminate-and-
 stay-resident (TSR) programs or drivers with Windows for Workgroups or Setup. 
