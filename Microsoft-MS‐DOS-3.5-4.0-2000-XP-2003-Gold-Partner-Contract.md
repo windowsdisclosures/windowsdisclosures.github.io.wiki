@@ -563,7 +563,7 @@ If you have this OPK CD, just add /WMI to the MKIMG command.</p>
 
 <p><a href="https://archive.org/details/longhorn-transformation-pack">Longhorn Transformation Pack</a>
 
-<p>Windows 8.1</p>
+<h2>Windows 8.1</h2>
 <ul>
 <li> App Compatibility and Device Compatibility</li>
 <li>    App Store</li>
