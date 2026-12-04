@@ -33,7 +33,7 @@
  <p>Git, SVN, Mercurial</p>
 
  <li>Kernel Platform</li>
- </p>Boo Kernel, Cosmic, Mach, Windows Research Kernel, Linux Kernel, XNU</p>
+ </p>Boo Kernel, Cosmic, Mach, Windows Research Kernel, Linux Kernel, XNU, Slackware</p>
 
 <li>    Licensing and Deployment</li>
 
