@@ -30,7 +30,7 @@ key extensibility points, replaced several old, home-grown collections and
 containers with safer, more efficient 
 
 * [STL containers](https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022)
-* [Windows Implementation Libraries - WIL](https://github.com/Microsoft/wil).
+* [Windows Implementation Libraries - WIL](https://github.com/Microsoft/wil)
 
 #### Via Windows Package Manager CLI (aka winget)
 
