@@ -11,10 +11,11 @@ Navigate to the SpecSharp\Microsoft.SpecSharp\LastKnownGood10 directory. Execute
 
 Open up SpecSharp10.sln in Visual Studio 2010 and build the "Debug" configuration (which should be selected by default). Right click on the "Checkin Tests" project and build it to make sure the regressions pass.
 
-    The previous step builds a new version of the Spec# binaries. If you want to register the new version with Visual Studio, then you should close the Visual Studio IDE, and (using a command prompt with administrator privileges) navigate to the SpecSharp\Microsoft.SpecSharp\Registration directory. Execute RegisterCurrent.cmd to register your new version with Visual Studio. If you want to deregister this version, execute the Clean.cmd script in this directory.
+The previous step builds a new version of the Spec# binaries. If you want to register the new version with Visual Studio, then you should close the Visual Studio IDE, and (using a command prompt with administrator privileges) navigate to the SpecSharp\Microsoft.SpecSharp\Registration directory. Execute RegisterCurrent.cmd to register your new version with Visual Studio. If you want to deregister this version, execute the Clean.cmd script in this directory.
 
-    If your registered version of Spec# becomes unusable in VisualStudio for any reason, you can try deregistering and registering it again, by repeating (with Visual Studio closed) either step 1 (to go back to the bootstrap version) or step 3 (for your currently-compiled version) above.
-    Note that to run the Spec# verifier with a new version, you need to build SscBoogie, as described below.
+If your registered version of Spec# becomes unusable in VisualStudio for any reason, you can try deregistering and registering it again, by repeating (with Visual Studio closed) either step 1 (to go back to the bootstrap version) or step 3 (for your currently-compiled version) above.
+
+Note that to run the Spec# verifier with a new version, you need to build SscBoogie, as described below.
 
 SscBoogie (after successfully building Spec#)
 
