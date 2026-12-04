@@ -49,6 +49,7 @@
 <li>    Search, View, and Command</li>
 <li>    Security & Identity</li>
  <li>   Storage & Files Systems</li>
+ <p>WinFS</p>
  <li>   Sustained Engineering</li>
  <li>   Telemetry</li>
  <li>   User-Centered Experience</li>
