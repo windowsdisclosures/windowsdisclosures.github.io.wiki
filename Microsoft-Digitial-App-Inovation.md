@@ -1,4 +1,4 @@
-Inbox App Version. A fresh installation of Windows 11 24H2 or Microsoft Windows 11 IoT 2024 LTSC originally shipped with Windows Terminal 1.20 or 1.21 before automatically updating via the Microsoft Store.
+Inbox App Version. A fresh installation of Windows 11 24H2 or Microsoft Windows 11 IoT 2024 LTSC 
 
 ### Manual Configuration Of Your Environment 
 
@@ -55,7 +55,7 @@ text, globalization, configurability, theming & styling, and more.
 The Terminal will also need to meet our goals and measures to ensure it remains
 fast and efficient, and doesn't consume vast amounts of memory or power.
 
-These limitations led us to create the new Windows Terminal.
+Originally shipped with Windows Terminal 1.20 or 1.21 before automatically updating via the Microsoft Store.
 
 ### Creating the new Windows Terminal
 
