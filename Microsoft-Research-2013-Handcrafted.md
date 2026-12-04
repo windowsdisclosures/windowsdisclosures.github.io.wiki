@@ -12,7 +12,7 @@
 <li>    Ecosystem Fundamentals</li>
 <p>Gasalt<p>
 <li>    Engineer Desktop</li>
-<p>Windows SDK's including Beta's and Release Candidates, Windows API Code Pack</p>
+<p>Windows SDK's including Beta's and Release Candidates, Windows API Code Pack, Powershell</p>
 <li>    Engineering System</li>
 <p>Eclipse, Sharpen, Spec#, VSIP 2005</p>
 <li>    Enterprise Networking</li>
@@ -60,6 +60,7 @@
  <li>   Telemetry</li>
  <li>   User-Centered Experience</li>
  <li>   Windows Online</li>
+ <p>Silverlight, Silverlight SDK's, Silverlight Toolkit, Moonlight, WinJS</p>
   <li>  Windows Update</li>
   <li>  Wireless and Networking services</li>
  <li>XAML</li>
