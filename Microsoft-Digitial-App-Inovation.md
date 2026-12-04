@@ -1,4 +1,4 @@
-### Manual configuration of your environment 
+### Manual Configuration Of Your Environment 
 
 * You must be running Windows 10 2004 (build >= 10.0.19041.0) or later to run
   Windows Terminal
