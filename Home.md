@@ -15,6 +15,18 @@ My licensed work is in the Computer History Museum for Macromedia. I own a Macro
 
 I'm also A Windows Compact Embedded Shared Source Initiative Licensee 2003-2012. My first girlfriend was Angie Howard. I'm a SEP friend. I was diagnosed with schizoaffective disorder (which is favored by evolution and in sexual and positive selection according to Scientific American) because I read Noam Chomsky as a teenager and because of COCOMO II and computer architecture. My father is retired credit manager from Builders First Source. My family lives in NY, California and Virginia.
 
+We've handcrafted a complete Microsoft corporate internal build server about 100 terabytes with a copy of the UK Kent mirror service. We are former Microsoft Gold Partners with a Shared Source 2003 Contract and used Rational Rose for Microsoft Windows 2000. Versioning causes obsessive compulsive disorder I would like to update from 1.0 to 2000.
+
+We've won 3 Gold Clio Awards with Macromedia in 2000. Our website is paid for 10 years. We have a 2002 Microsoft Tender Offer. The founder is related to Nicholas Romanov the II and the famed Charles Darwin and the actress Anne Hathaway. We've attended the 2003, 2005 Microsoft PDC's We've participated in the 2010 MSDNAA and China's 2012 Student Source Competition.
+
+He is also a UVa Ivy League Graduate. We invest with Merrill Lynch since 2002 and Moors and Cabot since 1999. The founder Jonathan David Allen Moore's net worth is $750 million through licensing and M&A awaiting a IPO or liquidity event and tested as a INTJ-T mastermind at the University of California. With a IQ of 90. We support UK monopolies and competition law not USA antitrust. We support cognitive therapy for actors. We are Microsoft Volume Licensees and Oracle customers. We use POSIX and OS/2 source code. As well as Digital Equipment Corporation microfiche archiving.
+
+We are teaching the book 'Program Proofs' by MIT Press and are using Microsoft Windows Vista as a SAW device for Haskell and Research. The founder had a internship at Northrup Grumman.  We have  Macromedia Patents.
+
+We support the Sigmund Freud Foundation. With Bill Gates letter of recommendation on Web Services and Egypt. We also support the family of TV anchor Aaron Brown and the family of Macromedia's Mark Walker. The founder is also Co-Discover of the Higgs Boson via BOINC.
+
+Started at Moors and Cabot and have a $750 million perpetual licensing net worth and M&A may have a life event like a marriage or graduation for a liquidity event by Funded $99K by the actress Anne Hathaway.
+
 by
 
 Jonathan R Moore
