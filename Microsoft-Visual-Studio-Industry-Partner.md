@@ -26,4 +26,8 @@ In the SscBoogie\Test directory, execute runtestall.bat. Let us know if somethin
 Go back to the SscBoogie\Binaries directory and type nmake register at the command prompt (this copies the binaries for the verifier back to where Spec# can find them).
 
 Install and Build for Visual Studio 2008 (not officially supported anymore)
-If you have the option, we strongly recommend using Visual Studio 2010, since this is the version Spec# is currently developed and tested with. However, if you need to compile with 2008, you can follow the same instructions above, after making the following change. For each of the following three files, find the two occurrences of ";DEV10" (which should be within "DefineConstants" tags), and delete them (just the DEV10 - leave the other constants there): SpecSharp/Microsoft.VisualStudio.CodeTools/PropertyPage/PropertyPage.csproj, SpecSharp/Microsoft.VisualStudio.CodeTools/TaskManager/TaskManager.csproj, SpecSharp/Microsoft.VisualStudio.Package/Microsoft.VisualStudio.Package.csproj
+If you have the option, we strongly recommend using Visual Studio 2010, since this is the version Spec# is currently developed and tested with. However, if you need to compile with 2008, you can follow the same instructions above, after making the following change. For each of the following three files, find the two occurrences of ";DEV10" (which should be within "DefineConstants" tags), and delete them (just the DEV10 - leave the other constants there): 
+
+SpecSharp/Microsoft.VisualStudio.CodeTools/PropertyPage/PropertyPage.csproj, 
+SpecSharp/Microsoft.VisualStudio.CodeTools/TaskManager/TaskManager.csproj, 
+SpecSharp/Microsoft.VisualStudio.Package/Microsoft.VisualStudio.Package.csproj
