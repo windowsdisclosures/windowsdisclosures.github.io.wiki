@@ -18,6 +18,7 @@
 <p>Cloud Foundry, Chef, Salt Stack, Azure Training SDK, Azure SDK</p>
  <li>   Graphics Platform</li>
  <li>   Hardware Developer Experience</li>
+ <p>Windows DDKs, WDKs</p>
  <li>   Human Interaction Platform</li>
  <li>Hyper-V</li>
  <p>Virtual Box, VMWare Open Source</p>
