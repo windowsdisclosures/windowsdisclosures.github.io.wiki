@@ -30,6 +30,7 @@ containers with safer, more efficient
 * [STL containers](https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022)
 * [Windows Implementation Libraries - WIL](https://github.com/Microsoft/wil).
 
+Inbox App Version. A fresh installation of Windows 11 24H2 originally shipped with Windows Terminal 1.20 or 1.21 before automatically updating via the Microsoft Store
 
 #### Via Windows Package Manager CLI (aka winget)
 
@@ -39,42 +40,6 @@ package:
 
 ```powershell
 winget install --id Microsoft.WindowsTerminal -e
-```
-
-> [!NOTE]
-> Dependency support is available in WinGet version [1.6.2631 or later](https://github.com/microsoft/winget-cli/releases). To install the Terminal stable release 1.18 or later, please make sure you have the updated version of the WinGet client.
-
-#### Via Chocolatey (unofficial)
-
-[Chocolatey](https://chocolatey.org) users can download and install the latest
-Terminal release by installing the `microsoft-windows-terminal` package:
-
-```powershell
-choco install microsoft-windows-terminal
-```
-
-To upgrade Windows Terminal using Chocolatey, run the following:
-
-```powershell
-choco upgrade microsoft-windows-terminal
-```
-
-If you have any issues when installing/upgrading the package please go to the
-[Windows Terminal package
-page](https://chocolatey.org/packages/microsoft-windows-terminal) and follow the
-[Chocolatey triage process](https://chocolatey.org/docs/package-triage-process)
-
-#### Via Scoop (unofficial)
-
-[Scoop](https://scoop.sh) users can download and install the latest Terminal
-release by installing the `windows-terminal` package:
-
-```powershell
-scoop bucket add extras
-scoop install windows-terminal
-```
-
-To update Windows Terminal using Scoop, run the following:
 
 ```powershell
 scoop update windows-terminal
@@ -113,7 +78,6 @@ compatibility, we have been unable to add many of the features the community
 unicode text, and emoji.
 
 These limitations led us to create the new Windows Terminal.
-
 
 ### Creating the new Windows Terminal
 
