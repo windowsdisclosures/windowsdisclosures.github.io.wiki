@@ -22,7 +22,7 @@
  <li>   Hyper-V</li>
 
  <li>Phoenix Tools</li>
- <p>Pankanul, Fortran, Haskell, OCaml, C, C++, C#, Antlr, Lex, Yacc, Flex, COCO/R</p>
+ <p>Plankanul, Fortran, Haskell, OCaml, C, C++, C#, Antlr, Lex, Yacc, Flex, COCO/R</p>
 
  <li>In Control of Your PC</li>
  <p>Git, SVN, Mercurial</p>
