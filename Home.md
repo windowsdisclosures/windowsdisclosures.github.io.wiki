@@ -25,7 +25,7 @@ We support the Sigmund Freud Foundation. With Bill Gates letter of recommendatio
 
 Started at Moors and Cabot and have a $750 million perpetual licensing net worth and M&A may have a life event like a marriage or graduation for a liquidity event by Funded $99K by the actress Anne Hathaway.
 
-In Dec on 2026 I used Amazon Web services and Python to retrieve the Microsoft Redstone Dataset 168GB and began work on Windows for Rust.
+In Dec on 2026 I used Amazon Web services and Python to retrieve the Microsoft Redstone Dataset 168GB from Hugging Face and began work on Windows for Rust.
 
 by
 
