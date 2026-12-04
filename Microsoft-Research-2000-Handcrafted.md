@@ -7,7 +7,7 @@
 <li> Windows 2000 DNA Suite</li>
 <li>Rational Software</li>
 <li>Microsoft Research Pan for USENET With Source</li>
-<li>LANPort</li>
+<li>LAMPort</li>
 There are three TLA+ tools available in this distribtion:
 
  1) The Syntactic Analyzer: A parser and syntax checker for TLA+
