@@ -139,6 +139,19 @@ Should you wish to contact us for any reason besides the above mentioned bug rep
 <li>2002 & 2006 Shared Source Common Language Infrastructure</li>
 <li> Windows 2000 DNA Suite</li>
 <li>Rational Software</li>
+<p>Rational Software (originally founded as Rational Machines in 1981) was a software engineering tools company acquired by IBM in February 2003 for $2.1 billion. Its full corporate name prior to acquisition was Rational Software Corporation.
+
+History and Acquisition
+
+• Founding: Started in [1](https://en.wikipedia.org/wiki/Rational_Software)981 by Paul Levy and Mike Devlin to build tools for modular architecture and iterative software development.
+• Early Focus: Released the Rational Environment in 1985 for the Ada programming language, running on custom Rational 1000 hardware.
+• Name Change: Adopted the name Rational Software in 1994 as it shifted away from proprietary hardware.
+• IBM Acquisition: Acquired by IBM in February [2](https://www.youtube.com/watch?v=Nx9zfTgUzh4)003, becoming part of IBM's software and DevOps portfolio (see more on Rational Software).
+
+Key Products and Methodologies
+
+• Modeling & Architecture: Rational Rose, Rational Software Modeler, Rhapsody, and Rational Software Architect.
+• Process & Requirements: Rational Unified Process (RUP) and DOORS</li>
 <li>Microsoft Research Pan for USENET With Source</li>
 <li>LAMPort</li>
 There are three TLA+ tools available in this distribtion:
