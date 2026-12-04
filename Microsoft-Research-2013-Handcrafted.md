@@ -17,6 +17,7 @@
 <li>    Global Experience</li>
 <p>Cloud Foundry, Chef, Salt Stack, Azure Training SDK, Azure SDK</p>
  <li>   Graphics Platform</li>
+ <p>Image Libraries 2005, 2026</p>
  <li>   Hardware Developer Experience</li>
  <p>Windows DDKs, WDKs</p>
  <li>   Human Interaction Platform</li>
