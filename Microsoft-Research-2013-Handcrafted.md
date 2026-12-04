@@ -13,7 +13,7 @@
 <li>    Ecosystem Fundamentals</li>
 <p>Gasalt<p>
 <li>    Engineer Desktop</li>
-<p>Windows SDK's including Beta's and Release Candidates, Windows API Code Pack, Powershell</p>
+<p>Windows SDK's including Beta's and Release Candidates, Windows API Code Pack, Powershell, Classic Explorer</p>
 <li>    Engineering System</li>
 <p>Eclipse, Sharpen, Spec#, VSIP 2005, Sharpdevelop, Monodevelop</p>
 <li>    Enterprise Networking</li>
