@@ -12,6 +12,7 @@
 <li>    Ecosystem Fundamentals</li>
 <p>Gasalt<p>
 <li>    Engineer Desktop</li>
+<p>Windows API Code Pack</p>
 <li>    Engineering System</li>
 <p>Eclipse, Sharpen, Spec#, VSIP 2005</p>
 <li>    Enterprise Networking</li>
