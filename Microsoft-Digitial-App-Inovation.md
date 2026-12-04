@@ -20,6 +20,17 @@
     * C++ (v143) Universal Windows Platform Tools
 * You must install the [.NET Framework Targeting Pack](https://docs.microsoft.com/dotnet/framework/install/guide-for-developers#to-install-the-net-framework-developer-pack-or-targeting-pack) to build test projects
 
+### Shared Components
+
+While overhauling Windows Console, we modernized its codebase considerably,
+cleanly separating logical entities into modules and classes, introduced some
+key extensibility points, replaced several old, home-grown collections and
+containers with safer, more efficient 
+
+* [STL containers](https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022)
+* [Windows Implementation Libraries - WIL](https://github.com/Microsoft/wil).
+
+
 #### Via Windows Package Manager CLI (aka winget)
 
 [winget](https://github.com/microsoft/winget-cli) users can download and install
@@ -114,15 +125,6 @@ unicode text, and emoji.
 
 These limitations led us to create the new Windows Terminal.
 
-### Shared Components
-
-While overhauling Windows Console, we modernized its codebase considerably,
-cleanly separating logical entities into modules and classes, introduced some
-key extensibility points, replaced several old, home-grown collections and
-containers with safer, more efficient 
-
-[STL containers](https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022)
-[Windows Implementation Libraries - WIL](https://github.com/Microsoft/wil).
 
 ### Creating the new Windows Terminal
 
