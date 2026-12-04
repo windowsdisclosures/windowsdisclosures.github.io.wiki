@@ -49,7 +49,7 @@
 
 <li>    Reliability, Security, and Privacy</li>
 <li>    Runtime Experience</li>
-<p>.NET Framework Reference Source, Dynamic Runtime, .NET MicroFramework, NanoFramework</p>
+<p>.NET Framework Reference Source, Dynamic Language Runtime, .NET MicroFramework, NanoFramework</p>
 <li>    Search, View, and Command</li>
 <li>Security & Identity</li>
 <p>Phrack, MiniFuzz, OneFuzz, Windows Security Encyclopedia<p/>
