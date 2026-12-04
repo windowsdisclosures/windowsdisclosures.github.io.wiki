@@ -1,17 +1,11 @@
 RedStone: Curating General, Code, Math, and QA Data for Large Language Models
 
-<html><body>
-<!--StartFragment--><div id="content-inner"><div id="abs"><div class="authors"><a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Chang,+Y" rel="nofollow">Yaoyao Chang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Cui,+L" rel="nofollow">Lei Cui</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Dong,+L" rel="nofollow">Li Dong</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Huang,+S" rel="nofollow">Shaohan Huang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Huang,+Y" rel="nofollow">Yangyu Huang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Huang,+Y" rel="nofollow">Yupan Huang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Li,+S" rel="nofollow">Scarlett Li</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Lv,+T" rel="nofollow">Tengchao Lv</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Ma,+S" rel="nofollow">Shuming Ma</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Sun,+Q" rel="nofollow">Qinzheng Sun</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Wang,+W" rel="nofollow">Wenhui Wang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Wei,+F" rel="nofollow">Furu Wei</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Xin,+Y" rel="nofollow">Ying Xin</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Yang,+M" rel="nofollow">Mao Yang</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Yin,+Q" rel="nofollow">Qiufeng Yin</a>, <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Zhang,+X" rel="nofollow">Xingxing Zhang</a></div>            
-    
-    
-
-
-
-    <blockquote class="abstract mathjax">
-            Pre-training Large Language Models (LLMs) on high-quality, meticulously curated datasets is widely recognized as critical for enhancing their performance and generalization capabilities. This study explores the untapped potential of Common Crawl as a comprehensive and flexible resource for pre-training LLMs, addressing both general-purpose language understanding and specialized domain knowledge. We introduce RedStone, an innovative and scalable pipeline engineered to extract and process data from Common Crawl, facilitating the creation of extensive and varied pre-training datasets. Unlike traditional datasets, which often require expensive curation and domain-specific expertise, RedStone leverages the breadth of Common Crawl to deliver datasets tailored to a wide array of domains. In this work, we exemplify its capability by constructing pre-training datasets across multiple fields, including general language understanding, code, mathematics, and question-answering tasks. The flexibility of RedStone allows for easy adaptation to other specialized domains, significantly lowering the barrier to creating valuable domain-specific datasets. Our findings demonstrate that Common Crawl, when harnessed through effective pipelines like RedStone, can serve as a rich, renewable source of pre-training data, unlocking new avenues for domain adaptation and knowledge discovery in LLMs. This work also underscores the importance of innovative data acquisition strategies and highlights the role of web-scale data as a powerful resource in the continued evolution of LLMs. RedStone code and data samples will be publicly available at \url{<a href="https://aka.ms/redstone" rel="external noopener nofollow" class="link-external link-https">this https URL</a>}.
-    </blockquote>
 
     
+
+
+
+      
     <div class="metatable">
       
 Subjects: | Computation and Language (cs.CL)
