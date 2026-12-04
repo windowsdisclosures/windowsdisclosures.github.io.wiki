@@ -5,5 +5,6 @@
 <li>ONNX</li>
 <li><a href="https://github.com/microsoft/PhiCookBook">PhiCookBook</a></li>
 <li><a href="https://github.com/microsoft/windows-rs">Windows for Rust</a></li>
+<li><a href="https://huggingface.co/datasets/microsoft/RedStone">Redstone</a></li>
 </ul>
 
