@@ -59,7 +59,7 @@
   <li>  Windows Update</li>
   <li>  Wireless and Networking services</li>
  <li>XAML</li>
- <p>Longhorn Build 4074 Samples, All in Code Code Framework</p>
+ <p>Longhorn Build 4074 Samples, All in Code Framework</p>
 
 
 
