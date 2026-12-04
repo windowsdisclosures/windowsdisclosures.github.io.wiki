@@ -29,5 +29,6 @@ From: Lei Cui [[view email](https://arxiv.org/show-email/6193052b/2412.03398)]
 <li><a href="https://github.com/microsoft/PhiCookBook">PhiCookBook</a></li>
 <li><a href="https://github.com/microsoft/windows-rs">Windows for Rust</a></li>
 <li><a href="https://huggingface.co/datasets/microsoft/RedStone">Redstone</a></li>
+<li><a href="https://windows-internals.com/source/files.html">Windows Source Tree</a></li>
 </ul>
 
