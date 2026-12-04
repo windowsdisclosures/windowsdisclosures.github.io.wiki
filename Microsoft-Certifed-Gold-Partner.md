@@ -602,7 +602,7 @@ If you have this OPK CD, just add /WMI to the MKIMG command.</p>
  <p>Git, SVN, Mercurial</p>
 
  <li>Kernel Platform</li>
- </p>Boo Kernel, Cosmic, Mach, Windows Research Kernel, Linux Kernel, XNU, Slackware</p>
+ </p>Boo Kernel, Cosmic, Mach, OpenMach, CHESS, Windows Research Kernel, Linux Kernel, XNU, Slackware</p>
 
 <li>    Licensing and Deployment</li>
 
