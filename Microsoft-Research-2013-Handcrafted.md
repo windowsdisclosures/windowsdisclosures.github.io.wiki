@@ -14,7 +14,7 @@
 <li>    Engineer Desktop</li>
 <p>Windows SDK's including Beta's and Release Candidates, Windows API Code Pack, Powershell</p>
 <li>    Engineering System</li>
-<p>Eclipse, Sharpen, Spec#, VSIP 2005</p>
+<p>Eclipse, Sharpen, Spec#, VSIP 2005, Sharpdevelop, Monodevelop</p>
 <li>    Enterprise Networking</li>
 <li>    Global Experience</li>
 <p>Cloud Foundry, Chef, Salt Stack, Azure Training SDK, Azure SDK</p>
