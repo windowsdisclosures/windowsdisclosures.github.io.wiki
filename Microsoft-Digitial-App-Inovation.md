@@ -1,4 +1,4 @@
-RedStone: Curating General, Code, Math, and QA Data for Large Language Models    
+Redstone: Curating General, Code, Math, and QA Data for Large Language Models    
   
       
 Subjects: | Computation and Language (cs.CL)
