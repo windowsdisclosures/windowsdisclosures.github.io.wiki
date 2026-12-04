@@ -7,6 +7,7 @@
 <p>Project MICA, Apple's Darwin, Open Solaris 2009, Solaris FOSS Program, Open Vision Platform</p>
 <li>    App Experience</li>
 <li>    Core Experience Evolved</li>
+<p>Windows Compact Embedded 3.0-2013</p>
 <li>    Device Connectivity</li>
 <li>    Devices & Networking Experience</li>
 <li>    Ecosystem Fundamentals</li>
