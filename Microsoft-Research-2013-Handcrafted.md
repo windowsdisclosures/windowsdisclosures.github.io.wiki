@@ -61,7 +61,7 @@
  <li>   Telemetry</li>
  <li>   User-Centered Experience</li>
  <li>   Windows Online</li>
- <p>Silverlight, Silverlight SDK's, Silverlight Toolkit, Moonlight, WinJS</p>
+ <p>Silverlight, Silverlight SDK's, Silverlight Toolkit, Moonlight, OpenSilver, WinJS</p>
   <li>  Windows Update</li>
   <li>  Wireless and Networking services</li>
  <li>XAML</li>
