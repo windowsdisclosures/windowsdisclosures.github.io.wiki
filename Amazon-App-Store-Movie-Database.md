@@ -11,7 +11,7 @@ Macromedia Flash
 <li>Preloader</li>
 <li>Data - Text load</li>
 <li>Data - XML</li>
-<li>Prototypes - Vista</li>
+<li>Prototypes - Windows Vista</li>
 <li>Prototypes - Windows 2000</li>
 </ul>
 
