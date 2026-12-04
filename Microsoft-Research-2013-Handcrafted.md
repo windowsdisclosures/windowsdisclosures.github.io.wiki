@@ -17,6 +17,7 @@
 <li>    Engineering System</li>
 <p>Eclipse, Sharpen, Spec#, VSIP 2005, Sharpdevelop, Monodevelop</p>
 <li>    Enterprise Networking</li>
+<p>ISC</p>
 <li>    Global Experience</li>
 <p>Cloud Foundry, Chef, Salt Stack, Azure Training SDK, Azure SDK</p>
  <li>   Graphics Platform</li>
@@ -42,7 +43,7 @@
  <p>DirectX SDK's, OpenGL from SGI</p>
 
  <li>   Networking Core</li>
- <p>FreeBSD CVS Tree, Apple Talk, and ISC</p> 
+ <p>FreeBSD CVS Tree, Apple Talk</p> 
 
 <li>Performance</li>
 
