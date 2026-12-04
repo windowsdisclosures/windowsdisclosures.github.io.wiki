@@ -1,9 +1,10 @@
 <h2>Microsoft Windows 8.0/8.1</h2>
 <ul>
-<li> App Compatibility and Device Compatibility</li>
-<p> Project MICA, Apple's Darwin, Open Solaris 2009, Solaris FOSS Program, Open Vision Platform, RFC's and Interopability</p>
+<li>App Compatibility and Device Compatibility</li>
+<p>RFC's and Interopability</p>
 <li>    App Store</li>
 <li>    Applications and Media Experience</li>
+<p>Project MICA, Apple's Darwin, Open Solaris 2009, Solaris FOSS Program, Open Vision Platform</p>
 <li>    App Experience</li>
 <li>    Core Experience Evolved</li>
 <li>    Device Connectivity</li>
