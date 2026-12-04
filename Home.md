@@ -1,5 +1,7 @@
 <h3>Microsoft Windows Disclosures and Gold Partner Contract</h3>
 
+https://www.microsoft.com/en-us/microsoft-unified/premier-support
+
 by
 
 Jonathan R Moore
