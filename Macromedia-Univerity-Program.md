@@ -21,7 +21,6 @@ ABOUT MACROMEDIA
 Macromedia s mission is to add life to the Web.  Our award-winning products empower developers to provide the most engaging experiences on the Web and enable more effective e-business.  Headquartered in San Francisco, Macromedia
 (NASDAQ: MACR) has more than 1000 employees worldwide and is available on the Internet at http://www.macromedia.com/.
 
-# # #
 Macromedia, Flash, Director, Dreamweaver, Fireworks, and FreeHand are trademarks or registered trademarks of Macromedia, Inc. as indicated.
 
 Gabriela Barragan
