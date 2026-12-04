@@ -19,7 +19,8 @@
  <li>   Graphics Platform</li>
  <li>   Hardware Developer Experience</li>
  <li>   Human Interaction Platform</li>
- <li>   Hyper-V</li>
+ <li>Hyper-V</li>
+ <p>Virtual Box, VMWare Open Source</p>
 
  <li>Phoenix Tools</li>
  <p>Plankanul, Fortran, Haskell, OCaml, C, C++, C#, Antlr, Lex, Yacc, Flex, COCO/R</p>
