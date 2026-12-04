@@ -31,12 +31,3 @@ by
 
 Jonathan R Moore
 
-<p align="center">
-    <img src="https://github.com/windowsdisclosures/windowsdisclosures.github.io/blob/master/img/Gold_Partner.jpg">
-</p>
-
-Including for Premier Support including postmortem and incidents including the actress Anne Hathaway.
-
-https://www.microsoft.com/en-us/microsoft-unified/premier-support
-
-https://wesolve.tech/services/proactive-it/
