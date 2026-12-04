@@ -54,7 +54,7 @@
 
 <li>    Reliability, Security, and Privacy</li>
 <li>    Runtime Experience</li>
-<p>.NET Framework Reference Source, Dynamic Language Runtime, .NET MicroFramework, NanoFramework</p>
+<p>.NET Framework Reference Source, Dynamic Language Runtime, .NET MicroFramework, NanoFramework, Shared Source Common Language Infustructure</p>
 <li>Search, View, and Command</li>
 <p>Search Connectors, Webbase</p>
 <li>Security & Identity</li>
