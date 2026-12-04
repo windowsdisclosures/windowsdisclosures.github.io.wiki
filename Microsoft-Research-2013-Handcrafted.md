@@ -20,6 +20,10 @@
  <li>   Hardware Developer Experience</li>
  <li>   Human Interaction Platform</li>
  <li>   Hyper-V</li>
+
+ <li>Phoenix Tools</li>
+ <p>Pankanul, Fortran, Haskell, OCaml, C, C++, C#, Antlr, Lex, Yacc, Flex, COCO/R</p>
+
  <li>In Control of Your PC</li>
  <p>Git, SVN, Mercurial</p>
 
@@ -51,6 +55,6 @@
   <li>  Windows Update</li>
   <li>  Wireless and Networking services</li>
  <li>   XAML</li>
-<li>fbl_tools_phoenix</li>
+
 <li>fbl_system_licensing</li>
 
