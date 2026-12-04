@@ -564,7 +564,7 @@ If you have this OPK CD, just add /WMI to the MKIMG command.</p>
 <p><a href="https://archive.org/details/longhorn-transformation-pack">Longhorn Transformation Pack</a>
 
 <h2>Going Public</h2>
-<p>We need to go over the money a little you need to turn intangables into cash with a income statement and the startup contract for small business founders get $10 million tax free witht he 1202 tx exclusion. From perpetual licensing. Accoding to Forreseter reasech and Jay Forester from 1973 and Bill Gates. $8K a paid licence.</p>
+<p>Started at Moors and Cabot and have a $750 million perpetual licensing net worth and M&A may have a life event like a marriage or graduation for a liquidity event by turning liquidity event by turning value into liquidity with a withdrawal. Funded $99K by the actress Anne Hathaway paid my Hollywood lifetime dues and FDIC insured with $250K On SSDI no asset limit. On Medicare and Medicaid and have insurance. Own 8 archers of land and a house in the birthplace of country music. Mom gave me my Nasdaq application.</p>
 
 <p>To begin a new project in college, work in the public->internal directory start in the SDKTOOLS We used Detiel in college. You might want the 6th Edtion. The later editions are kinda weak.</p>
 
