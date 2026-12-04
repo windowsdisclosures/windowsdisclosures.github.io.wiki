@@ -1,4 +1,4 @@
-In 2001 went to Flash Kit on Internet.com and helped with the Spielberg Movie's Artificial 'Intelligence 2001', 2003 Finding Nemo.
+In 2001 went to Flash Kit on Internet.com and helped with the Spielberg Movie's 'Artificial Intelligence 2001', 'Finding Nemo 2003'.
 
 Macromedia Flash 4, 5, CS2, CS6, CC2017, CC2022
 
