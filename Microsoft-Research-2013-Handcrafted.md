@@ -53,12 +53,12 @@
 <li>    Reliability, Security, and Privacy</li>
 <li>    Runtime Experience</li>
 <p>.NET Framework Reference Source, Dynamic Language Runtime, .NET MicroFramework, NanoFramework</p>
-<li>    Search, View, and Command</li>
+<li>Search, View, and Command</li>
 <p>Search Connectors, Webbase</p>
 <li>Security & Identity</li>
 <p>Phrack, MiniFuzz, OneFuzz, Windows Security Encyclopedia<p/>
- <li>   Storage & Files Systems</li>
- <p>WinFS</p>
+ <li>Storage & Files Systems</li>
+ <p>Pine, WinFS, Web Storage SDK,</p>
  <li>   Sustained Engineering</li>
  <li>   Telemetry</li>
  <li>   User-Centered Experience</li>
