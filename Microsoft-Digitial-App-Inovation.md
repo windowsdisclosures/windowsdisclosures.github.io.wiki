@@ -3,6 +3,6 @@
 <li>Windows SDK, DDK, ADK and PE Addon</li>
 <li>WindowsApp SDK</li>
 <li>ONNX</li>
-<li><a href="https://github.com/microsoft/windows-rs">Windows Rust</a>
+<li><a href="https://github.com/microsoft/windows-rs">Windows for Rust</a>
 </ul>
 
