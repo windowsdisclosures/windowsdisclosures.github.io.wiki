@@ -58,7 +58,8 @@
  <li>   Windows Online</li>
   <li>  Windows Update</li>
   <li>  Wireless and Networking services</li>
- <li>   XAML</li>
+ <li>XAML</li>
+ <p>Longhorn Build 4074 Samples, All in Code Code Framework</p>
 
-<li>fbl_system_licensing</li>
+
 
