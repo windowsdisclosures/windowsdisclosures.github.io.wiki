@@ -1,5 +1,7 @@
 In 2001 went to Flash Kit on Internet.com and helped with the Spielberg Movie's Artificial Intelligence 2001', 2003 Finding Nemo.
 
+Macromedia Flash 
+
 <ul>
 <li>Math -  Distance from the Center</li>
 <li>Math -  Sqrt</li>
