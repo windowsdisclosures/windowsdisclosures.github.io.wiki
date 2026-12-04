@@ -9,8 +9,6 @@ I've worked for ID Software for Quake 1, 2 and 3 Arena. I was born with as lisp.
 I've done work with BSD in 2001 on the Common Desktop Environment for x86. I would like to teach the top down software design approach of Bell Labs Plan 9 to students. I have submitted my Bell Labs academic scholar application to Nokia Bell Labs awaiting approval in 2026.
 My Microsoft Bizspark startup builds, FreeBSD, Windows NT 4.0, Windows XP and Windows Server 2003 from a shared source 2007 System integrator contract in my email.
 
-I have $14.2 million in value in my base account I just need to link the deposit account to the base account to the bank. The value is in perpetual software licensing and books.
-
 My licensed work is in the Computer History Museum for Macromedia. I own a Macromedia Patent Portfolio. I helped ship Macromedia Studio 8 and Windows Server 2003 and the Windows 11 Dev Drive. I also worked on official Windows 8/8.1 PowerPoint Storyboards.
 
 I'm also A Windows Compact Embedded Shared Source Initiative Licensee 2003-2012. My first girlfriend was Angie Howard. I'm a SEP friend. I was diagnosed with schizoaffective disorder (which is favored by evolution and in sexual and positive selection according to Scientific American) because I read Noam Chomsky as a teenager and because of COCOMO II and computer architecture. My father is retired credit manager from Builders First Source. My family lives in NY, California and Virginia.
