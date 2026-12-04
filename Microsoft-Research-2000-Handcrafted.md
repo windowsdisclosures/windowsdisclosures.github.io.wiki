@@ -156,16 +156,16 @@ For instruction to install and run the tools, please go to
 
    http://research.microsoft.com/users/lamport/tla/tools.html
 
-<li>WWMX Platform</li>
+li>WWMX Platform</li>
 The World-Wide Media eXchange (WWMX) was an early Microsoft Research project (circa 2003–2004) for browsing, sharing, and organizing geo-coded digital photos on a map. It let users explore location-stamped images by map coordinates or capture dates, upload their own geo-tagged photos, and build photo stories with maps and notes.
 
 How WWMX Worked
-
-• Map & Time Browsing: Users could click points on a world map to see photos taken nearby, select a photo to view its location, or filter images by date.
-• Client-Server Architecture: A central database stored metadata, usage stats, pointers to full-resolution media, and small thumbnails (under 8 KB) indexed by [2](https://dl.acm.org/doi/pdf/10.1145/1026653.1026660)D coordinates for fast map queries.
-• Photo Stories: The WWMX client supported authoring photo sequences paired with text annotations and location maps, which could be opened with the WWMX Story Viewer.
+<ul>
+<li>Map & Time Browsing: Users could click points on a world map to see photos taken nearby, select a photo to view its location, or filter images by date.</li>
+<li>Client-Server Architecture: A central database stored metadata, usage stats, pointers to full-resolution media, and small thumbnails (under 8 KB) indexed by [2](https://dl.acm.org/doi/pdf/10.1145/1026653.1026660)D coordinates for fast map queries.</li>
+<li> Photo Stories: The WWMX client supported authoring photo sequences paired with text annotations and location maps, which could be opened with the WWMX Story Viewer.</li>
 
 Connection to Other Microsoft Research Projects
 
-• MyLifeBits & SenseCam: WWMX's mapping interface was ported into the MyLifeBits personal digital archive to display where photos and SenseCam wearable-camera images were captured.
-• Modern Platforms: WWMX was an early experimental photo-mapping system rather than a current product; Microsoft Research later built broader platforms like the Platform for Situated Intelligence for multimodal, sensor-driven AI applications
+<li> MyLifeBits & SenseCam: WWMX's mapping interface was ported into the MyLifeBits personal digital archive to display where photos and SenseCam wearable-camera images were captured.</li>
+<li>Modern Platforms: WWMX was an early experimental photo-mapping system rather than a current product; Microsoft Research later built broader platforms like the Platform for Situated Intelligence for multimodal, sensor-driven AI applications</li>
