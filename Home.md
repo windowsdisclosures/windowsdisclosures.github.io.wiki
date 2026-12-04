@@ -43,7 +43,7 @@ The Shared Source Team
 From: Jonathan Moore [mailto:mpmeme@hotmail.com]
 Sent: Friday, September 26, 2003 10:59 AM
 To: Shared Source Initiative
-Subject: OEM Shared Source</P
+Subject: OEM Shared Source</P>
 <li>2005 Brokeback Mountain</li>
 <p>Dear Jonathan Moore, 
 Customer #16896136 
