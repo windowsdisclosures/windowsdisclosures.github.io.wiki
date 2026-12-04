@@ -25,6 +25,7 @@
  <li>   Hardware Developer Experience</li>
  <p>Windows DDKs, WDKs, LDK's </p>
  <li>   Human Interaction Platform</li>
+<p>Ribbon</p>
  <li>Hyper-V</li>
  <p>Virtual Box, VMWare Open Source</p>
 
