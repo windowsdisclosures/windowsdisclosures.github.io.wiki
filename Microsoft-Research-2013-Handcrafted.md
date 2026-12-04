@@ -25,12 +25,12 @@
  <p>Virtual Box, VMWare Open Source</p>
 
  <li>Phoenix Tools</li>
- <p>Plankanul, Fortran, Haskell, OCaml, C, C++, C#, Antlr, Lex, Yacc, Flex, COCO/R, Phoenix SDK</p>
+ <p>Plankanul, Fortran, Haskell, OCaml, C, C++, C#, Antlr, Lex, Yacc, Flex, COCO/R, Geeks Ltd, Phoenix SDK</p>
 
  <li>In Control of Your PC</li>
  <p>Git, SVN, Mercurial</p>
 
- <li>   Kernel Platform</li>
+ <li>Kernel Platform</li>
  </p>Boo Kernel, Cosmic, Mach, Windows Research Kernel, Linux Kernel, XNU</p>
 
 <li>    Licensing and Deployment</li>
