@@ -16,6 +16,6 @@ Including for Premier Support including postmortem and incidents including the a
 Customer #16896136 
 The next MSDN software update is scheduled to ship the fifth week of June, and software is available on MSDN Subscriber Downloads today Paid $5K
 </p>
-<li>2013 Colossial MS Support Case # SRX080922601486</li>
+<li>2013 Colossial MS Support Case # SRX080922601486 paid $400</li>
 
 
