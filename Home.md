@@ -54,5 +54,21 @@ The next MSDN software update is scheduled to ship the fifth week of June, and s
 <li>2008 Get Smart MS Case Number MS Case# SRX080128600146 paid $400</li>
 <li>2008 Rachel Getting Married MS Case Number MS Case# SRX080128600146 paid $400</li>
 <li>2013 Colossial MS Support Case # SRX080922601486 paid $400</li>
+<li>2026 Mother Mary</li>
+<p>Hey Jonathan,
+Great to chat last week!
+Here is the logo attached.
+Also I’d like to introduce you to Ben Casey who is our East Coast Territory Manager for Ableton!
+Best,
+Ed
+-- 
+Ed Flis
+Community Coordinator
+Ableton AG
+Schoenhauser Allee 6-7
+10119 Berlin, Germany
 
-
+Management Board/Vorstand: Gerhard Behles, Jan Bohl
+Chair of the Supervisory Board/Vorsitzender des Aufsichtsrats: Uwe Struck
+Registered Office/Sitz: Berlin, Amtsgericht Berlin-Charlottenburg, HRB
+72838
