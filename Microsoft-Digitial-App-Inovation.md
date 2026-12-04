@@ -1,4 +1,4 @@
-Inbox App Version. A fresh installation of Windows 11 24H2 or Microsoft Windows 11 IoT 2024 LTSC 
+Inbox App Version. A fresh installation of Windows 11 24H2 or Microsoft Windows 11 IoT 2024 LTSC Until 2034
 
 ### Manual Configuration Of Your Environment 
 
