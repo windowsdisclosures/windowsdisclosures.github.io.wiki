@@ -1,1 +1,1 @@
-Windows Terminal and the New Razzle on GitHub
+Windows Terminal and the New Razzle on Microsoft's GitHub
