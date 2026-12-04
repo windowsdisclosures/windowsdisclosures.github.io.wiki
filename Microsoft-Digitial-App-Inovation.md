@@ -1,3 +1,5 @@
+Inbox App Version. A fresh installation of Windows 11 24H2 or Microsoft Windows 11 IoT 2024 LTSC originally shipped with Windows Terminal 1.20 or 1.21 before automatically updating via the Microsoft Store.
+
 ### Manual Configuration Of Your Environment 
 
 * You must be running Windows 10 2004 (build >= 10.0.19041.0) or later to run
@@ -29,8 +31,6 @@ containers with safer, more efficient
 
 * [STL containers](https://docs.microsoft.com/en-us/cpp/standard-library/stl-containers?view=vs-2022)
 * [Windows Implementation Libraries - WIL](https://github.com/Microsoft/wil).
-
-Inbox App Version. A fresh installation of Windows 11 24H2 or Microsoft Windows 11 IoT 2024 LTSC originally shipped with Windows Terminal 1.20 or 1.21 before automatically updating via the Microsoft Store
 
 #### Via Windows Package Manager CLI (aka winget)
 
