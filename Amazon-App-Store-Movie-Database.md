@@ -9,6 +9,8 @@ Macromedia Flash
 <li>Physics - Cyclone</li>
 <li>Physics - 3d Engine</li>
 <li>Preloader</li>
+<li>Data - Text load</li>
+<li>Data - XML</li>
 </ul>
 
 https://www.imdb.me/jonathanmoore
