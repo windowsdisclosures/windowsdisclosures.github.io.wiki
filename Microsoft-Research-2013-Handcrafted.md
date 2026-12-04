@@ -15,7 +15,7 @@
 <li>    Engineer Desktop</li>
 <p>Windows SDK's including Beta's and Release Candidates, Windows API Code Pack, Powershell, Classic Explorer</p>
 <li>    Engineering System</li>
-<p>Eclipse, Sharpen, Spec#, VSIP 2005, Sharpdevelop, Monodevelop</p>
+<p>Eclipse, Sharpen, Spec#, VSIP 2005, Sharpdevelop, Monodevelop, CodeJock</p>
 <li>    Enterprise Networking</li>
 <p>ISC</p>
 <li>    Global Experience</li>
