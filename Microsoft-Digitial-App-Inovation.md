@@ -24,6 +24,7 @@ From: Lei Cui [[view email](https://arxiv.org/show-email/6193052b/2412.03398)]
 <ul>
 <li>Visual Studio 2019</li>
 <li>Windows SDK, DDK, ADK and PE Addon</li>
+<li><a href="https://github.com/microsoft/microsoft-ui-XAML">WinUI</a>
 <li>WindowsApp SDK</li>
 <li>ONNX</li>
 <li><a href="https://github.com/microsoft/PhiCookBook">PhiCookBook</a></li>
