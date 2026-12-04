@@ -6,5 +6,7 @@ In 2001 went to Flash Kit on Internet.com and helped with the Spielberg Movie's 
 <li>Math -  Tempertature</li>
 <li>Physics - Cyclone</li>
 <li>Physics - 3d Engine</li>
+<li>Preloader</li>
+</ul>
 
 https://www.imdb.me/jonathanmoore
