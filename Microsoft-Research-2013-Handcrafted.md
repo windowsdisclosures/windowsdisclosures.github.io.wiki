@@ -23,7 +23,7 @@
  <p>Virtual Box, VMWare Open Source</p>
 
  <li>Phoenix Tools</li>
- <p>Plankanul, Fortran, Haskell, OCaml, C, C++, C#, Antlr, Lex, Yacc, Flex, COCO/R</p>
+ <p>Plankanul, Fortran, Haskell, OCaml, C, C++, C#, Antlr, Lex, Yacc, Flex, COCO/R, Phoenix SDK</p>
 
  <li>In Control of Your PC</li>
  <p>Git, SVN, Mercurial</p>
