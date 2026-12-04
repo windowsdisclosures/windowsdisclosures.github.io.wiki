@@ -62,6 +62,7 @@
  <li>   Sustained Engineering</li>
  <li>   Telemetry</li>
  <li>   User-Centered Experience</li>
+<p>UX Guidelines</p>
  <li>   Windows Online</li>
  <p>Silverlight, Silverlight SDK's, Silverlight Toolkit, Moonlight, OpenSilver, WinJS</p>
   <li>  Windows Update</li>
