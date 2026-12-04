@@ -162,3 +162,5 @@ Richard Brown Associate Vice President of Marketing VIA Technologies Inc.
 Dave LeClair
 Vice President of Technology
 Vibren Technologies Inc.
+
+https://news.microsoft.com/source/2003/04/09/microsoft-announces-first-windows-ce-shared-source-program-to-allow-commercial-distribution-of-modified-source-code/
