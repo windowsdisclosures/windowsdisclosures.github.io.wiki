@@ -21,7 +21,7 @@
  <li>   Graphics Platform</li>
  <p>Image Libraries 2005, 2026</p>
  <li>   Hardware Developer Experience</li>
- <p>Windows DDKs, WDKs</p>
+ <p>Windows DDKs, WDKs, LDK's </p>
  <li>   Human Interaction Platform</li>
  <li>Hyper-V</li>
  <p>Virtual Box, VMWare Open Source</p>
