@@ -1,4 +1,4 @@
-https://github.com/windowsdisclosures/Disclousures
+https://github.com/windowsdisclosures/Disclosures
 
 “The burning of Milan” most commonly refers to Emperor Frederick I Barbarossa’s 1162 destruction of the city, though Milan also suffered catastrophic burnings and razings in 539 AD and 1943.
 Because several major historical events fit this description, here is an overview of the primary ones:
