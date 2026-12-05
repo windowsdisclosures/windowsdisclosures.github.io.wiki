@@ -41,4 +41,6 @@ From: Lei Cui [[view email](https://arxiv.org/show-email/6193052b/2412.03398)]
 
 https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/
 
+https://en.wikipedia.org/wiki/Windows_Runtime
+
 https://news.thewindowsclub.com/how-microsoft-designed-windows-11-operating-system-106000/
