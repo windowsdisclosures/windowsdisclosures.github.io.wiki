@@ -51,4 +51,6 @@ https://github.com/Microsoft/cppwinrt
 
 https://learn.microsoft.com/en-us/windows/apps/develop/cpp-winrt/
 
+https://github.com/windowsdisclosures/.NET-Framework-Reference-Source/releases/tag/V4.5.1
+
 https://huggingface.co/datasets/microsoft/RedStone
