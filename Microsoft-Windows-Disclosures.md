@@ -14,7 +14,7 @@ Destruction by Frederick Barbarossa
 • The Conflict: After Milan sided with the Byzantine Empire during the Gothic War, Ostrogothic forces led by Uraias—supported by 10,000 Burgundian allies—besieged the starving city.
 • The Destruction: Upon Milan's capitulation in March 539, the Goths and Burgundians burned and razed the city to the ground. Contemporary historian Procopius recorded that the male population was massacred and the women were enslaved. See the Wikipedia entry on the Siege of Milan (538–539) for full historical context.
 
-3. World War II Incendiary Bombings ([1](https://www.britannica.com/place/What-happened-during-Frederick-Barbarossas-siege-of-Milan-in-1162)943)
+3. World War II Incendiary Bombings 
 
 • The Raids: In July and August 1943, the Royal Air Force carried out heavy area bombings over Milan using hundreds of tons of incendiary bombs to force Italy's surrender.
 • The Damage: Massive firestorms gutted much of the historic city center, damaging landmarks such as La Scala, the Galleria Vittorio Emanuele II, and Sforza Castle, while leaving roughly 250,000 residents homeless.
