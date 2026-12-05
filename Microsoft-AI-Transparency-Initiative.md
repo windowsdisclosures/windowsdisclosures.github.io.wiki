@@ -46,3 +46,5 @@ https://en.wikipedia.org/wiki/Windows_Runtime
 https://www.pcgamer.com/software/operating-systems/microsoft-exec-confirms-windows-11-is-just-as-full-of-old-code-as-you-suspected-we-were-thinking-flying-cars-and-moon-stations-by-the-year-2026-not-win32/
 
 https://news.thewindowsclub.com/how-microsoft-designed-windows-11-operating-system-106000/
+
+https://github.com/Microsoft/cppwinrt
