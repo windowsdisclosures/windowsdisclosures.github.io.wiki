@@ -39,3 +39,4 @@ From: Lei Cui [[view email](https://arxiv.org/show-email/6193052b/2412.03398)]
 <li><a href="https://github.com/microsoft/windows-rs">Windows for Rust</a></li>
 </ul>
 
+https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/
