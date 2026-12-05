@@ -29,6 +29,7 @@ From: Lei Cui [[view email](https://arxiv.org/show-email/6193052b/2412.03398)]
 <li>Visual Studio 2019</li>
 <li>Windows SDK, DDK, ADK and PE Addon</li>
 <li><a href="https://sourceforge.net/projects/wtl/">Windows Template Library</a>
+<li><a href="https://github.com/windowsdisclosures/.NET-Framework-Reference-Source/releases/tag/V4.5.1">.NET Framework 4.5.1</a>
 <li>NodeJs</li>
 <li><a href="https://github.com/winjs/winjs">WinJS</a></li>
 <li><a href="https://windows-internals.com/source/files.html">Windows Source Tree</a></li>
@@ -54,6 +55,5 @@ https://learn.microsoft.com/en-us/windows/apps/develop/cpp-winrt/
 
 
 
-https://github.com/windowsdisclosures/.NET-Framework-Reference-Source/releases/tag/V4.5.1
 
 https://huggingface.co/datasets/microsoft/RedStone
