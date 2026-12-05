@@ -48,3 +48,5 @@ https://www.pcgamer.com/software/operating-systems/microsoft-exec-confirms-windo
 https://news.thewindowsclub.com/how-microsoft-designed-windows-11-operating-system-106000/
 
 https://github.com/Microsoft/cppwinrt
+
+https://huggingface.co/datasets/microsoft/RedStone
