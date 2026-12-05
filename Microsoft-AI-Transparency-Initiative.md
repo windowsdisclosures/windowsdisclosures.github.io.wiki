@@ -54,3 +54,5 @@ https://github.com/Microsoft/cppwinrt
 https://learn.microsoft.com/en-us/windows/apps/develop/cpp-winrt/
 
 https://huggingface.co/datasets/microsoft/RedStone
+
+https://www.montagar.com/~patj/dec/indexhandbooks.htm
