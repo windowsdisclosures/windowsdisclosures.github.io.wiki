@@ -53,3 +53,5 @@ Had Premier Support Help Me with the Microsoft SQL SISS Project
 https://learn.microsoft.com/en-us/sql/integration-services/sql-server-integration-services?view=sql-server-ver17
 
 https://news.softpedia.com/news/Download-Windows-for-Supercomputers-Tunning-Lizard-Tool-114970.shtml
+
+<img width="1200" height="621" alt="10201250569645202" src="https://github.com/user-attachments/assets/3a653545-3eb8-4ec0-9842-712a86426b82" />
