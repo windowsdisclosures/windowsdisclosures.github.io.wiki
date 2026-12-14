@@ -6,7 +6,7 @@
 <li><a href="http://www.vmsresource.org.uk/dtj_archive.html">VMS Journal Archive</a></li>
 <li><a href="">Digital Equipment Corp Source Code Only available to students.</a>
 </ul>
-No, Windows is not a fork of [OpenVMS](https://products.vmssoftware.com/openvms). Modern Windows (based on the Windows NT kernel) was written entirely from scratch by Microsoft, though its architecture was heavily inspired by VMS because they share the same lead designer.
+No, Windows is not a fork of OpenVMS. Modern Windows (based on the Windows NT kernel) was written entirely from scratch by Microsoft, though its architecture was heavily inspired by VMS because they share the same lead designer.
 <a href="https://archive.org/details/Windows8DEV">2012 China Competition Development Source DVD</a>
 <h2>Microsoft Windows 8.0/8.1</h2>
 <ul>
