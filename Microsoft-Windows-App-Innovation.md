@@ -3,3 +3,88 @@
 <li><a href="https://www.montagar.com/~patj/dec/indexhandbooks.htm">Digital Equipment Corporation Handbooks</a></li>
 <li><a href="http://www.vmsresource.org.uk/dtj_archive.html">VMS Journal Archive</a></li>
 </ul>
+
+<h2>Microsoft Windows 8.0/8.1</h2>
+<ul>
+<li>App Compatibility and Device Compatibility</li>
+<p>RFC's and Interopability</p>
+<li>App Store</li>
+<p>Movie Database</p>
+<li>    Applications and Media Experience</li>
+<p>Project MICA, Apple's Darwin, Open Solaris 2009, Solaris FOSS Program, Open Vision Platform, Singularity RDK, MOSA, Barrelfish, Ubuntu</p>
+<li>    App Experience</li>
+<li>    Core Experience Evolved</li>
+<p>Windows Compact Embedded 3.0-2013</p>
+<li>    Device Connectivity</li>
+<li>    Devices & Networking Experience</li>
+<li>    Ecosystem Fundamentals</li>
+<p>Gasalt<p>
+<li>    Engineer Desktop</li>
+<p>Windows SDK's including Beta's and Release Candidates, Windows API Code Pack, Powershell, Classic Explorer</p>
+<li>    Engineering System</li>
+<p>Eclipse, Sharpen, Spec#, VSIP 2005, Sharpdevelop, Monodevelop, CodeJock</p>
+<li>    Enterprise Networking</li>
+<p>ISC</p>
+<li>    Global Experience</li>
+<p>Cloud Foundry, Chef, Salt Stack, Azure Training SDK, Azure SDK</p>
+ <li>   Graphics Platform</li>
+ <p>Image Libraries 2005, 2026</p>
+ <li>   Hardware Developer Experience</li>
+ <p>Windows DDKs, WDKs, LDK's </p>
+ <li>   Human Interaction Platform</li>
+<p>Ribbon</p>
+ <li>Hyper-V</li>
+ <p>Virtual Box, VMWare Open Source</p>
+
+ <li>Phoenix Tools</li>
+ <p>Plankanul, Fortran, Haskell, OCaml, C, C++, C#, Antlr, Lex, Yacc, Flex, COCO/R, Geeks Ltd, Ironclad, Iron Languages not on GitHub, Dafeny, Boogie, Phoenix SDK</p>
+
+ <li>In Control of Your PC</li>
+ <p>Git, SVN, Mercurial</p>
+
+ <li>Kernel Platform</li>
+ </p>Boo Kernel, Cosmic, Mach, OpenMach, CHESS, Windows Research Kernel, Linux Kernel, XNU, Slackware</p>
+
+<li>    Licensing and Deployment</li>
+
+ <li>Media Platform</li>
+ <p>DirectX SDK's, OpenGL from SGI</p>
+
+ <li>   Networking Core</li>
+ <p>FreeBSD CVS Tree, Apple Talk</p> 
+
+<li>Performance</li>
+
+<li>Presentation and Composition</li>
+<p>Chat, WPF, .Net Framework Reference Source</p>
+
+<li>    Reliability, Security, and Privacy</li>
+<li>    Runtime Experience</li>
+<p>.NET Framework Reference Source, Dynamic Language Runtime, .NET MicroFramework, NanoFramework, Shared Source Common Language Infustructure</p>
+<li>Search, View, and Command</li>
+<p>Search Connectors, Webbase</p>
+<li>Security & Identity</li>
+<p>Phrack, MiniFuzz, OneFuzz, Windows Security Encyclopedia<p/>
+ <li>Storage & Files Systems</li>
+ <p>Pine, WinFS, Web Storage SDK,</p>
+ <li>   Sustained Engineering</li>
+ <li>   Telemetry</li>
+ <li>   User-Centered Experience</li>
+<p>UX Guidelines</p>
+ <li>   Windows Online</li>
+ <p>Silverlight, Silverlight SDK's, Silverlight Toolkit, Moonlight, OpenSilver, WinJS</p>
+  <li>  Windows Update</li>
+  <li>  Wireless and Networking services</li>
+ <li>XAML</li>
+ <p>Longhorn Build 4074 Samples, All in Code Framework</p>
+
+<h2>Going Public</h2>
+<p>Started at Moors and Cabot and have a $750 million perpetual licensing net worth and M&A may have a life event like a marriage or graduation for a liquidity event by turning liquidity event by turning value into liquidity with a withdrawal. Funded $99K by the actress Anne Hathaway paid my Hollywood lifetime dues and FDIC insured with $250K On SSDI no asset limit. On Medicare and Medicaid and have insurance. Own 8 archers of land and a house in the birthplace of country music. Mom gave me my Nasdaq application.</p>
+
+<p>To begin a new project in college, work in the public->internal directory start in the SDKTOOLS We used Detiel in college. You might want the 6th Edtion. The later editions are kinda weak.</p>
+
+<p>It's a good idea to compress a copy of the INTERNEL Directory before you start building projects. You might want to start with building Detours 1.5 and intalling Office 97 Professional to read and make powerpoints.</p>
+
+<p>You might also want to start with nasm and masm; masm is more original</p>
+
+<p>&copy; Jonathan Moore. All rights reserved. <a href="https://www.microsoft.com/en-us/legal">Microsoft Legal</a></p>
