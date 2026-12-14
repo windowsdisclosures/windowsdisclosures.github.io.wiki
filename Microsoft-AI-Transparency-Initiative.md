@@ -1,4 +1,4 @@
-https://news.microsoft.com/source/2026/11/17/microsoft-and-organizations-across-industries-launch-ai-transparency-initiative-to-strengthen-enterprise-trust-in-ai-models-and-agents/
+<li><a href="https://news.microsoft.com/source/2026/11/17/microsoft-and-organizations-across-industries-launch-ai-transparency-initiative-to-strengthen-enterprise-trust-in-ai-models-and-agents/">Microsoft and organizations across industries launch AI Transparency Initiative</a>
 
 Redstone: Curating General, Code, Math, and QA Data for Large Language Models    
   
