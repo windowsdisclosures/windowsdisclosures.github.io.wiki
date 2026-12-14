@@ -42,9 +42,8 @@ From: Lei Cui [[view email](https://arxiv.org/show-email/6193052b/2412.03398)]
 <li>WindowsApp SDK</li>
 <li><a href="https://onnx.ai/">ONNX</a></li>
 <li><a href="https://github.com/microsoft/PhiCookBook">PhiCookBook</a></li>
-<li><a href="https://huggingface.co/datasets/microsoft/RedStone">Redstone</a></li>
 <li><a href="https://github.com/microsoft/windows-rs">Windows for Rust</a></li>
-<li><a href="https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/">Windows for Rust</a></li>
+<li><a href="https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/">Ignite 2026</a></li>
 <li><a href="https://en.wikipedia.org/wiki/Windows_Runtime">Windows Runtime</a></li>
 <li><a href="https://www.pcgamer.com/software/operating-systems/microsoft-exec-confirms-windows-11-is-just-as-full-of-old-code-as-you-suspected-we-were-thinking-flying-cars-and-moon-stations-by-the-year-2026-not-win32/">Windows 11 is full of Old Code</a></li>
 <li><a href="https://news.thewindowsclub.com/how-microsoft-designed-windows-11-operating-system-106000/">How Windows 11 is Designed</a></li>
