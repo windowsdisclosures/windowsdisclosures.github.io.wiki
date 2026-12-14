@@ -11,7 +11,7 @@ My Microsoft Bizspark startup builds, FreeBSD, Windows NT 4.0, Windows XP and Wi
 
 My licensed work is in the Computer History Museum for Macromedia. I own a Macromedia Patent Portfolio. I helped ship Macromedia Studio 8 and Windows Server 2003 and the Windows 11 Dev Drive. I also worked on official Windows 8/8.1 PowerPoint Storyboards. I won 3 Gold Clio Awards with Macromedia in 2000 and was for innocent of stalking charges with WCYB. I was diagnosed with schizoaffective disorder (which is favored by evolution and in sexual and positive selection according to Scientific American) and so was Aaron Carter of the Princess Diaries Soundtrack made by Macromedia because Anne Hathaway is my soulmate and its theory of the mind.
 
-I'm also A Windows Compact Embedded Shared Source Initiative Licensee 2003-2012.  and because of COCOMO II and computer architecture. My father is retired credit manager from Builders First Source. My family lives in NY, California and Virginia.
+I'm also A Windows Compact Embedded Shared Source Initiative Licensee 2003-2013.  and because of COCOMO II and computer architecture. My father is retired credit manager from Builders First Source. My family lives in NY, California and Virginia.
 
 We've handcrafted a complete Microsoft corporate internal build server about 100 terabytes with a copy of the UK Kent mirror service. We are former Microsoft Gold Partners with a Shared Source 2003 Contract and used Rational Rose for Microsoft Windows 2000. Versioning causes obsessive compulsive disorder I would like to update from 1.0 to 2000.
 
