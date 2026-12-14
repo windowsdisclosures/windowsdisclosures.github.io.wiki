@@ -28,9 +28,6 @@ From: Lei Cui [[view email](https://arxiv.org/show-email/6193052b/2412.03398)]
 [v1] Wed, 4 Dec 2024 15:27:39 UTC (2,250 KB)
 
 <ul>
-<li><a href="https://decuserve.com/">Decserve</a>
-<li><a href="https://www.montagar.com/~patj/dec/indexhandbooks.htm">Digital Equipment Corporation Handbooks</a></li>
-<li><a href="http://www.vmsresource.org.uk/dtj_archive.html">VMS Source</a></li>
 <li>Visual Studio 2019</li>
 <li>Windows SDK, DDK, ADK and PE Addon</li>
 <li><a href="https://sourceforge.net/projects/wtl/">Windows Template Library</a>
