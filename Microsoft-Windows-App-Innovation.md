@@ -93,4 +93,7 @@ No, Windows is not a fork of OpenVMS. Modern Windows (based on the Windows NT ke
 
 <p>You might also want to start with nasm and masm; masm is more original</p>
 
+<img width="1651" height="992" alt="Screenshot 2026-12-14 003413" src="https://github.com/user-attachments/assets/66cd1fe0-e603-4037-acfc-75b703539898" />
+
+
 <p>&copy; Jonathan Moore. All rights reserved. <a href="https://www.microsoft.com/en-us/legal">Microsoft Legal</a></p>
