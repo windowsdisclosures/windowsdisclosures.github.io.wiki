@@ -4,6 +4,7 @@
 <li><a href="http://www.vmsresource.org.uk/dtj_archive.html">VMS Journal Archive</a></li>
 </ul>
 
+<a href="https://archive.org/details/Windows8DEV">2012 China Competition Development Source DVD</a>
 <h2>Microsoft Windows 8.0/8.1</h2>
 <ul>
 <li>App Compatibility and Device Compatibility</li>
