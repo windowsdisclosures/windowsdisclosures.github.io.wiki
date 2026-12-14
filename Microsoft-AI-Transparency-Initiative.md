@@ -30,6 +30,7 @@ From: Lei Cui [[view email](https://arxiv.org/show-email/6193052b/2412.03398)]
 <ul>
 <li><a href="https://decuserve.com/">Decserve</a>
 <li><a href="https://www.montagar.com/~patj/dec/indexhandbooks.htm">Digital Equipment Corporation Handbooks</a></li>
+<li><a href="http://www.vmsresource.org.uk/dtj_archive.html">VMS Source</a></li>
 <li>Visual Studio 2019</li>
 <li>Windows SDK, DDK, ADK and PE Addon</li>
 <li><a href="https://sourceforge.net/projects/wtl/">Windows Template Library</a>
@@ -44,17 +45,15 @@ From: Lei Cui [[view email](https://arxiv.org/show-email/6193052b/2412.03398)]
 <li><a href="https://huggingface.co/datasets/microsoft/RedStone">Redstone</a></li>
 <li><a href="https://github.com/microsoft/windows-rs">Windows for Rust</a></li>
 <li><a href="https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/">Windows for Rust</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Windows_Runtime">Windows for Rust</a></li>
-<li><a href="https://www.pcgamer.com/software/operating-systems/microsoft-exec-confirms-windows-11-is-just-as-full-of-old-code-as-you-suspected-we-were-thinking-flying-cars-and-moon-stations-by-the-year-2026-not-win32/">Windows for Rust</a></li>
-<li><a href="https://news.thewindowsclub.com/how-microsoft-designed-windows-11-operating-system-106000/">Windows for Rust</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Windows_Runtime">Windows Runtime</a></li>
+<li><a href="https://www.pcgamer.com/software/operating-systems/microsoft-exec-confirms-windows-11-is-just-as-full-of-old-code-as-you-suspected-we-were-thinking-flying-cars-and-moon-stations-by-the-year-2026-not-win32/">Windows 11 is full of Old Code</a></li>
+<li><a href="https://news.thewindowsclub.com/how-microsoft-designed-windows-11-operating-system-106000/">How Windows 11 is Designed</a></li>
 <li><a href="https://github.com/Microsoft/cppwinrt">WinRT</a></li>
-<li><a href="https://github.com/Microsoft/cppwinrt">WinRT</a></li>
-<li><a href="https://github.com/Microsoft/cppwinrt">WinRT</a></li>
-<li><a href="https://learn.microsoft.com/en-us/windows/apps/develop/cpp-winrt/">WinRT</a></li>
+<li><a href="https://learn.microsoft.com/en-us/windows/apps/develop/cpp-winrt/">WinRT Microsoft Learn</a></li>
 <li><a href="https://huggingface.co/datasets/microsoft/RedStone">Hugging Face Redstone</a></li>
-
-<li><a href="http://www.vmsresource.org.uk/dtj_archive.html">VMS Source</a></li>
 </ul>
+
+I Got ID --Pearl Jam
 
 
 
