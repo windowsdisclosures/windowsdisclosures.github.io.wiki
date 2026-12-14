@@ -27,6 +27,7 @@ From: Lei Cui [[view email](https://arxiv.org/show-email/6193052b/2412.03398)]
 
 <ul>
 <li><a href="https://decuserve.com/">Decserve</a>
+<li><a href="https://www.montagar.com/~patj/dec/indexhandbooks.htm">Digital Equipment Corporation Handbooks</a></li>
 <li>Visual Studio 2019</li>
 <li>Windows SDK, DDK, ADK and PE Addon</li>
 <li><a href="https://sourceforge.net/projects/wtl/">Windows Template Library</a>
@@ -49,7 +50,7 @@ From: Lei Cui [[view email](https://arxiv.org/show-email/6193052b/2412.03398)]
 <li><a href="https://github.com/Microsoft/cppwinrt">WinRT</a></li>
 <li><a href="https://learn.microsoft.com/en-us/windows/apps/develop/cpp-winrt/">WinRT</a></li>
 <li><a href="https://huggingface.co/datasets/microsoft/RedStone">Hugging Face Redstone</a></li>
-<li><a href="https://www.montagar.com/~patj/dec/indexhandbooks.htm">Hugging Face Redstone</a></li>
+
 <li><a href="http://www.vmsresource.org.uk/dtj_archive.html">VMS Source</a></li>
 </ul>
 
