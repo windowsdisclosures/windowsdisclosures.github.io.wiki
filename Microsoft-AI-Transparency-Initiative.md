@@ -26,6 +26,7 @@ From: Lei Cui [[view email](https://arxiv.org/show-email/6193052b/2412.03398)]
 [v1] Wed, 4 Dec 2024 15:27:39 UTC (2,250 KB)
 
 <ul>
+<li><a href="https://decuserve.com/">Decserve</a>
 <li>Visual Studio 2019</li>
 <li>Windows SDK, DDK, ADK and PE Addon</li>
 <li><a href="https://sourceforge.net/projects/wtl/">Windows Template Library</a>
@@ -39,24 +40,32 @@ From: Lei Cui [[view email](https://arxiv.org/show-email/6193052b/2412.03398)]
 <li><a href="https://github.com/microsoft/PhiCookBook">PhiCookBook</a></li>
 <li><a href="https://huggingface.co/datasets/microsoft/RedStone">Redstone</a></li>
 <li><a href="https://github.com/microsoft/windows-rs">Windows for Rust</a></li>
+<li><a href="https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/">Windows for Rust</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Windows_Runtime">Windows for Rust</a></li>
+<li><a href="https://www.pcgamer.com/software/operating-systems/microsoft-exec-confirms-windows-11-is-just-as-full-of-old-code-as-you-suspected-we-were-thinking-flying-cars-and-moon-stations-by-the-year-2026-not-win32/">Windows for Rust</a></li>
+<li><a href="https://news.thewindowsclub.com/how-microsoft-designed-windows-11-operating-system-106000/">Windows for Rust</a></li>
+<li><a href="https://github.com/Microsoft/cppwinrt">WinRT</a></li>
+<li><a href="https://github.com/Microsoft/cppwinrt">WinRT</a></li>
+<li><a href="https://github.com/Microsoft/cppwinrt">WinRT</a></li>
+<li><a href="https://learn.microsoft.com/en-us/windows/apps/develop/cpp-winrt/">WinRT</a></li>
+<li><a href="https://huggingface.co/datasets/microsoft/RedStone">Hugging Face Redstone</a></li>
+<li><a href="https://www.montagar.com/~patj/dec/indexhandbooks.htm">Hugging Face Redstone</a></li>
+<li><a href="http://www.vmsresource.org.uk/dtj_archive.html">VMS Source</a></li>
 </ul>
 
-https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/
 
-https://en.wikipedia.org/wiki/Windows_Runtime
 
-https://www.pcgamer.com/software/operating-systems/microsoft-exec-confirms-windows-11-is-just-as-full-of-old-code-as-you-suspected-we-were-thinking-flying-cars-and-moon-stations-by-the-year-2026-not-win32/
 
-https://news.thewindowsclub.com/how-microsoft-designed-windows-11-operating-system-106000/
 
-https://github.com/Microsoft/cppwinrt
 
-https://learn.microsoft.com/en-us/windows/apps/develop/cpp-winrt/
 
-https://huggingface.co/datasets/microsoft/RedStone
 
-https://www.montagar.com/~patj/dec/indexhandbooks.htm
 
-http://www.vmsresource.org.uk/dtj_archive.html
 
-https://decuserve.com/
+
+
+
+
+
+
+
