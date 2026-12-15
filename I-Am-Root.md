@@ -13,7 +13,7 @@
 
 <p>I graduated the University of Virginia in 2013 and was put back in the 2004 catalog.</p>
 
-<p>I worked for Sears in 2002-2004 and joined Microsoft's Freedom To Innovation Network.</p>
+<p>I worked for Sears in 2001-2004 and joined Microsoft's Freedom To Innovation Network.</p>
 
 <p>No, Windows is not a fork of OpenVMS. Modern Windows (based on the Windows NT kernel) was written entirely from scratch by Microsoft, though its architecture was heavily inspired by VMS because they share the same lead designer.</p>
 
