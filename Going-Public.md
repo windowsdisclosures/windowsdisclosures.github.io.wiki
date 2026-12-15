@@ -1,4 +1,4 @@
-Started at Moors and Cabot and have a $750 million perpetual licensing net worth and M&A may have a life event like a marriage or graduation for a liquidity event by turning liquidity event by turning value into liquidity with a withdrawal. Own 8 archers of land and a house in the birthplace of country music. Mom gave me my Nasdaq application.
+Started at Moors and Cabot and have a $750 million perpetual licensing net worth and M&A may have a life event like a marriage or graduation for a liquidity event by turning liquidity event by turning value into liquidity with a withdrawal. Own 8 archers of land and a house in the birthplace of country music. Mom gave me my Nasdaq application. investing 15% of illiuid assets per tender offer.
 
 To begin a new project in college, work in the public->internal directory start in the SDKTOOLS We used Detiel in college. You might want the 6th Edtion. The later editions are kinda weak.
 
