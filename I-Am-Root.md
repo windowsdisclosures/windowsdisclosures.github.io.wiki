@@ -1,10 +1,3 @@
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Digital_Equipment_Corporation">Digital Equipment Corporation</a>
-<li><a href="https://decuserve.com/">Decserve</a>
-<li><a href="https://en.wikipedia.org/wiki/DEC_MICA">DEC MICA</a>
-<li><a href="https://www.montagar.com/~patj/dec/indexhandbooks.htm">Digital Equipment Corporation Handbooks</a></li>
-<li><a href="http://www.vmsresource.org.uk/dtj_archive.html">VMS Journal Archive</a></li>
-</ul>
 <p>My Great Grandfather worked on the trans continental railroad.</p>
 <p>My Grandfather was first gunner in WWII in the Navy.</p>
 <p>Mom called a Atlanta, Ga Radio Station DJ and asked for a copy of Pearl Jam's Private Radio in 1994. Including the after party.</p>
@@ -18,6 +11,13 @@
 
 <p>I graduated the University of Virginia in 2013 and was put back in the 2004 catalog.</p>
 
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Digital_Equipment_Corporation">Digital Equipment Corporation</a>
+<li><a href="https://decuserve.com/">Decserve</a>
+<li><a href="https://en.wikipedia.org/wiki/DEC_MICA">DEC MICA</a>
+<li><a href="https://www.montagar.com/~patj/dec/indexhandbooks.htm">Digital Equipment Corporation Handbooks</a></li>
+<li><a href="http://www.vmsresource.org.uk/dtj_archive.html">VMS Journal Archive</a></li>
+</ul>
 
 <p>No, Windows is not a fork of OpenVMS. Modern Windows (based on the Windows NT kernel) was written entirely from scratch by Microsoft, though its architecture was heavily inspired by VMS because they share the same lead designer.</p>
 
