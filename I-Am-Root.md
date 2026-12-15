@@ -7,7 +7,7 @@
 </ul>
 
 <p>Worked in interior design win Mica Montgomery 96-99 Tell Tori Spelling of 90210 to give me my PILLAR Brian Williams of NBC Pillow Talk Tori</p>
-<p>Mom called a Atlanta, Ga Radio Station DJ and asked for a copy of Pearl Jam's Private Radio in 1994.</p>
+<p>Mom called a Atlanta, Ga Radio Station DJ and asked for a copy of Pearl Jam's Private Radio in 1994. Including the After Party.</p>
 
 
 No, Windows is not a fork of OpenVMS. Modern Windows (based on the Windows NT kernel) was written entirely from scratch by Microsoft, though its architecture was heavily inspired by VMS because they share the same lead designer.</p>
