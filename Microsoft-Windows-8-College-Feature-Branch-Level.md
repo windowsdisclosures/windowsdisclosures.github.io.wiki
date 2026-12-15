@@ -5,20 +5,20 @@
 <p>RFC's and Interoperability</p>
 <li>App Store</li>
 <p>Movie Database</p>
-<li>    Applications and Media Experience</li>
+<li>Applications and Media Experience</li>
 <p>Project MICA, Apple's Darwin, Open Solaris 2009, Solaris FOSS Program, Open Vision Platform, Singularity RDK, MOSA, Barrelfish, Ubuntu</p>
-<li>    App Experience</li>
-<li>    Core Experience Evolved</li>
+<li>App Experience</li>
+<li>Core Experience Evolved</li>
 <p>Windows Compact Embedded 3.0-2013</p>
-<li>    Device Connectivity</li>
-<li>    Devices & Networking Experience</li>
-<li>    Ecosystem Fundamentals</li>
+<li>Device Connectivity</li>
+<li>Devices & Networking Experience</li>
+<li>Ecosystem Fundamentals</li>
 <p>Gasalt<p>
-<li>    Engineer Desktop</li>
+<li>Engineer Desktop</li>
 <p>Windows SDK's including Beta's and Release Candidates, Windows API Code Pack, Powershell, Classic Explorer</p>
-<li>    Engineering System</li>
+<li>Engineering System</li>
 <p>Eclipse, Sharpen, Spec#, VSIP 2005, Sharpdevelop, Monodevelop, CodeJock</p>
-<li>    Enterprise Networking</li>
+<li>Enterprise Networking</li>
 <p>ISC</p>
 <li>    Global Experience</li>
 <p>Cloud Foundry, Chef, Salt Stack, Azure Training SDK, Azure SDK</p>
