@@ -14,8 +14,10 @@
 
 <p>In 2001 I made a interview with WCYB with Ann Carter didn't go well she claimed I was stalking her. Why would I want her? She was 10 years my senior. I was found innocent of all charges. I was diagnosed with Schizoaffective and the next this I know the Princess Diaries soundtrack came out with Aaron Carter also diagnosed with Schizophrenia and the song 'Miss you More' was on the CD-ROM made by Macromedia and Disney. I was a fan of the X-files a the time by Chris Carter. I worked for Sears in 2001-2004 and joined Microsoft's Freedom To Innovation Network.</p>
 
+<p>In 2003 I received a Gold Partner Contract from Microsoft for the Shared Source Common Language Infrastructure and Windows CE and in 2005 a Visual Studio 2005 Industry Partner Paid contract for three years renewed for 3 years.</p>
+
 <p>I graduated the University of Virginia in 2013 and was put back in the 2004 catalog.</p>
-<p>The rest are Microsoft purchases contracts and Anne Hathaway Movie references</p>
+
 
 <p>No, Windows is not a fork of OpenVMS. Modern Windows (based on the Windows NT kernel) was written entirely from scratch by Microsoft, though its architecture was heavily inspired by VMS because they share the same lead designer.</p>
 
