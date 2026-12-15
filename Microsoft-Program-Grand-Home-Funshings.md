@@ -1,3 +1,6 @@
+https://news.microsoft.com/source/1996/06/24/microsoft-announces-program-to-empower-end-users-with-certification-in-microsoft-office-applications/
+
+
 <p>
 <ul>
 <li><a href="https://en.wikipedia.org/wiki/Digital_Equipment_Corporation">Digital Equipment Corporation</a>
