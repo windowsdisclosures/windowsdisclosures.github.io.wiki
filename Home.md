@@ -22,7 +22,9 @@ My Microsoft Bizspark startup builds, FreeBSD, Windows NT 4.0, Windows XP and Wi
 
 My licensed work is in the Computer History Museum for Macromedia. I own a Macromedia Patent Portfolio. I helped ship Macromedia Studio 8 and Windows Server 2003 and the Windows 11 Dev Drive. I also worked on official Windows 8/8.1 PowerPoint Storyboards. I won 3 Gold Clio Awards with Macromedia in 2000 and was for innocent of stalking charges with WCYB. I was diagnosed with schizoaffective disorder (which is favored by evolution and in sexual and positive selection according to Scientific American) and so was Aaron Carter of the Princess Diaries Soundtrack made by Macromedia because Anne Hathaway is my soulmate and its theory of the mind.
 
-I'm also A Windows Compact Embedded Shared Source Initiative Licensee 2003-2013.  and because of COCOMO II and computer architecture. My father is retired credit manager from Builders First Source. My family lives in NY, California and Virginia.
+<p>In 2003 and 2005 I went the the Microsoft PDC. In 2008 I shipped a Visual Style Control and made a <a href="https://web.archive.org/web/20161105025917/https://referencesource.microsoft.com/">.NET Framework Reference Source Web Site.</a> In 2009 I completed the Design Principles and Scenarios Corporate course at Microsoft. Using Microsoft Expression and Silverlight. In 2009 I applied and received Microsoft Bizspark made a Human Genome Database that is not operational but passed Corporate inspection. Went through corporate graduation in 2018. from 2020-present I'm participated Azure for Students and GitHub Education. I taxes have been filed and all records kept. In 2018 I email the Internet Archive and asked how to cache the Archive Laura Welcher emailed me back with a advanced search and I just began looking up Microsoft software that way with a Device Partner work KMS Key. In 2018 I was accepted in the VMS Software Early Adopter program to learn to port OpenVMS from IA64 to x86 I now have a Community License.</p>
+
+I'm also A Windows Compact Embedded Shared Source Initiative Licensee 2003-2013 and because of COCOMO II and computer architecture. My father is retired credit manager from Builders First Source. My family lives in NY, California and Virginia.
 
 We've handcrafted a complete Microsoft corporate internal build server about 100 terabytes with a copy of the UK Kent mirror service. We are former Microsoft Gold Partners with a Shared Source 2003 Contract and used Rational Rose for Microsoft Windows 2000. Versioning causes obsessive compulsive disorder I would like to update from 1.0 to 2000.
 
@@ -42,12 +44,6 @@ by
 
 Jonathan R Moore
 
-
-
-
-
-
-<p>In 2003 and 2005 I went the the Microsoft PDC. In 2008 I shipped a Visual Style Control and made a <a href="https://web.archive.org/web/20161105025917/https://referencesource.microsoft.com/">.NET Framework Reference Source Web Site.</a> In 2009 I completed the Design Principles and Scenarios Corporate course at Microsoft. Using Microsoft Expression and Silverlight. In 2009 I applied and received Microsoft Bizspark made a Human Genome Database that is not operational but passed Corporate inspection. Went through corporate graduation in 2018. from 2020-present I'm participated Azure for Students and GitHub Education. I taxes have been filed and all records kept. In 2018 I email the Internet Archive and asked how to cache the Archive Laura Welcher emailed me back with a advanced search and I just began looking up Microsoft software that way with a Device Partner work KMS Key. In 2018 I was accepted in the VMS Software Early Adopter program to learn to port OpenVMS from IA64 to x86 I now have a Community License.</p>
 <p>
 <ul>
 <li><a href="https://en.wikipedia.org/wiki/Digital_Equipment_Corporation">Digital Equipment Corporation</a>
@@ -57,6 +53,13 @@ Jonathan R Moore
 <li><a href="http://www.vmsresource.org.uk/dtj_archive.html">VMS Journal Archive</a></li>
 </ul>
 </p>
+
+
+
+
+
+
+
 
 <p>No, Windows is not a fork of OpenVMS. Modern Windows (based on the Windows NT kernel) was written entirely from scratch by Microsoft, though its architecture was heavily inspired by VMS because they share the same lead designer.</p>
 
