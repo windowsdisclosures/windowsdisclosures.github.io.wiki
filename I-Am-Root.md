@@ -1,7 +1,7 @@
 <p>My Great Grandfather worked on the trans continental railroad.</p>
 <p>My Grandfather was first gunner in WWII in the Navy.</p>
 <p>Mom called a Atlanta, Ga Radio Station DJ and asked for a copy of Pearl Jam's Private Radio in 1994. Including the after party.</p>
-<p>Worked in interior design win Mica Montgomery 96-99 Tell Tori Spelling of 90210 to give me my PILLAR Brian Williams of NBC Pillow Talk Tori</p>
+<p>Worked in interior design win Mica Montgomery 96-99 The Sony TV I bought collected data I was unaware of but requested in 2026. Tell Tori Spelling of 90210 to give me my PILLAR Brian Williams of NBC Pillow Talk Tori</p>
 
 <p>In 1998 I was approved for for Macromedia's Corporate Program with Disney. Paid for a 2000 Enterprise Microsoft Subscription. I gave speeches at ETSU. The Computer Science Admin said he would sponsor the Group and did. Hung out with the FBI in the Computer Science Lab's at ETSU. I was using a SGI Octane Computer with 3d Labs Graphic's. I graduated valatiorian of Predatory school in 2000. In 2001 I was watching the Today show on NBC and Katie Couric questioned quality of America by saying the name 'Jonathan' which means 'American' in Webster's Dictionary then the twin towers were hit under supervision of NBC's Bob Wright. I've been in therapy ever since. Also in 2001 I received a letter from Microsoft's Co Founder Bill Gates mentioning WSDL, SOAP, Web Services and Egypt and a Graduate Harvard Application from Dean David Cutler.</p>
 
