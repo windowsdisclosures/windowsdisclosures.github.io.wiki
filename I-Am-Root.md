@@ -9,6 +9,8 @@
 
 <p>In 2003 I received a Gold Partner Contract from Microsoft for the Shared Source Common Language Infrastructure Windows 2000/XP/2003 and Windows CE and in 2005 a Visual Studio 2005 Industry Partner paid contract for three years renewed for 3 years. In 2006 I received a market Microsoft Tender Offer. I worked for Microsoft for nine years. Paid for Premier Support. With 700 resource hours.</p>
 
+<p>In 2003 and 2005 I went the the Microsoft PDC. In 2009 I completed the Design Principles and Seninceos Corporate course at Microsoft.</p>
+
 <p>In 2009 I applied and received Microsoft Bizspark went through corporate graduation in 2018. I taxes have been filed and all records kept.</p>
 
 <p>I graduated the University of Virginia in 2013 and was put back in the 2004 catalog.</p>
