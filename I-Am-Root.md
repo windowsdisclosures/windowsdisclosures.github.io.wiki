@@ -6,7 +6,7 @@
 <li><a href="http://www.vmsresource.org.uk/dtj_archive.html">VMS Journal Archive</a></li>
 </ul>
 <p>Worked in interior design win Mica Montgomery 96-99 Tell Tori Spelling of 90210 to give me my PILLAR Brian Williams of NBC Pillow Talk Tori</p>
-No, Windows is not a fork of OpenVMS. Modern Windows (based on the Windows NT kernel) was written entirely from scratch by Microsoft, though its architecture was heavily inspired by VMS because they share the same lead designer.
+No, Windows is not a fork of OpenVMS. Modern Windows (based on the Windows NT kernel) was written entirely from scratch by Microsoft, though its architecture was heavily inspired by VMS because they share the same lead designer.</p>
 </br>
 <a href="https://archive.org/details/Windows8DEV">2012 China Competition Development Source DVD</a>
 
