@@ -14,6 +14,8 @@
 
 <p>In 2001 I was watching the Today show on NBC and Katie Couric questioned quality of America by saying the name 'Jonathan' which means 'American' in Webster's Dictionary then the twin towers were hit under supervision of NBC's Bob Wright. I've been in therapy ever since.</p>
 
+<p>Also in 2001 I received a letter from Microsoft's Co Founder Bill Gates mentioning Web Services and Egypt</p>
+
 
 
 <p>I graduated the University of Virginia in 2013 and was put back in the 2004 catalog.</p>
