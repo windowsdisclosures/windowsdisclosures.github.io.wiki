@@ -11,6 +11,8 @@
 
 <p>In 2003 and 2005 I went the the Microsoft PDC. In 2008 I shipped a Visual Style Control and made a <a href="https://web.archive.org/web/20161105025917/https://referencesource.microsoft.com/">.NET Framework Reference Source Web Site.</a></p> In 2009 I completed the Design Principles and Scenarios Corporate course at Microsoft. Using Microsoft Expression and Silverlight. In 2009 I applied and received Microsoft Bizspark went through corporate graduation in 2018. from 2020-present I'm participated Azure for Students and GitHub Education. I taxes have been filed and all records kept.In 2018 I email the Internet Archive and asked how to cache the Archive Larua Welcher emailed me back with a advanced search and I just began looking up Microsoft software that way with a Device Partner work KMS Key.</p>
 
+</br>
+
 <ul>
 <li><a href="https://en.wikipedia.org/wiki/Digital_Equipment_Corporation">Digital Equipment Corporation</a>
 <li><a href="https://decuserve.com/">Decserve</a>
