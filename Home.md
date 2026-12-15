@@ -31,3 +31,30 @@ by
 
 Jonathan R Moore
 
+<p>My Great Grandfather Charles Moore worked on the trans continental railroad.</p>
+<p>My Grandfather was first gunner in WWII in the Navy.</p>
+<p>Mom called a Atlanta, Ga Radio Station DJ and asked for a copy of Pearl Jam's Private Radio in 1994. Including the after party.</p>
+<p>Worked in interior design win Mica Montgomery 96-99 The Sony TV I bought collected data I was unaware of but requested in 2026. Tell Tori Spelling of 90210 to give me my PILLAR Brian Williams of NBC Pillow Talk Tori</p>
+
+<p>In 1998 I was approved for for Macromedia's Corporate Program with Disney. Paid for a 2000 Enterprise Microsoft Subscription. I gave speeches at ETSU. The Computer Science Admin said he would sponsor the Group and did. Hung out with the FBI in the Computer Science Lab's at ETSU. I was using a SGI Octane Computer with 3d Labs Graphic's. I graduated valatiorian of Predatory school in 2000. In 2001 I was watching the Today show on NBC and Katie Couric questioned quality of America by saying the name 'Jonathan' which means 'American' in Webster's Dictionary then the twin towers were hit under supervision of NBC's Bob Wright. I've been in therapy ever since. Also in 2001 I received a letter from Microsoft's Co Founder Bill Gates mentioning WSDL, SOAP, Web Services and Egypt and a Graduate Harvard Application from Dean David Cutler.</p>
+
+<p>In 2001 I made a interview with WCYB with Ann Carter didn't go well she claimed I was stalking her. Why would I want her? She was 10 years my senior. I was found innocent of all charges. I was diagnosed with Schizoaffective and the next this I know the Princess Diaries soundtrack came out with Aaron Carter also diagnosed with Schizophrenia and the song 'Miss you More' was on the CD-ROM made by Macromedia and Disney. I was a fan of the X-files a the time by Chris Carter. I worked for Sears in 2001-2004 and joined Microsoft's Freedom To Innovation Network and paid for a 2004 Microsoft Operating Systems Subscription. From 2006-2009 I paid for a Microsoft Action Pack Subscriptions. 
+
+<p>In 2003 I received a Gold Partner Contract from Microsoft for the Shared Source Common Language Infrastructure Windows 2000/XP/2003 and Windows CE and in 2005 a Visual Studio 2005 Industry Partner paid contract for three years renewed for 3 years. In 2006 I received a market Microsoft Tender Offer. I worked for Microsoft for nine years. Paid for Premier Support. With 700 resource hours.</p>
+
+<p>In 2003 and 2005 I went the the Microsoft PDC. In 2008 I shipped a Visual Style Control and made a <a href="https://web.archive.org/web/20161105025917/https://referencesource.microsoft.com/">.NET Framework Reference Source Web Site.</a> In 2009 I completed the Design Principles and Scenarios Corporate course at Microsoft. Using Microsoft Expression and Silverlight. In 2009 I applied and received Microsoft Bizspark made a Human Genome Database that is not operational but passed Corporate inspection. Went through corporate graduation in 2018. from 2020-present I'm participated Azure for Students and GitHub Education. I taxes have been filed and all records kept. In 2018 I email the Internet Archive and asked how to cache the Archive Laura Welcher emailed me back with a advanced search and I just began looking up Microsoft software that way with a Device Partner work KMS Key. In 2018 I was accepted in the VMS Software Early Adopter program to learn to port OpenVMS from IA64 to x86 I now have a Community License.</p>
+<p>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Digital_Equipment_Corporation">Digital Equipment Corporation</a>
+<li><a href="https://decuserve.com/">Decserve</a>
+<li><a href="https://en.wikipedia.org/wiki/DEC_MICA">DEC MICA</a>
+<li><a href="https://www.montagar.com/~patj/dec/indexhandbooks.htm">Digital Equipment Corporation Handbooks</a></li>
+<li><a href="http://www.vmsresource.org.uk/dtj_archive.html">VMS Journal Archive</a></li>
+</ul>
+</p>
+
+<p>No, Windows is not a fork of OpenVMS. Modern Windows (based on the Windows NT kernel) was written entirely from scratch by Microsoft, though its architecture was heavily inspired by VMS because they share the same lead designer.</p>
+
+<p>I graduated the University of Virginia in 2013 and was put back in the 2004 catalog.</p>
+
+
