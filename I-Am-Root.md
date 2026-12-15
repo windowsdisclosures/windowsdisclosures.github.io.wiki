@@ -24,7 +24,7 @@
 
 <p>I graduated the University of Virginia in 2013 and was put back in the 2004 catalog.</p>
 
-<p><a href="https://archive.org/details/Windows8DEV">2012 China Competition Development Source DVD</a></p>
+
 
 
 <h2>Going Public</h2>
