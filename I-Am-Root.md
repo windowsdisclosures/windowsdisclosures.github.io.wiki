@@ -4,7 +4,7 @@
 <p>Worked in interior design win Mica Montgomery 96-99 Tell Tori Spelling of 90210 to give me my PILLAR Brian Williams of NBC Pillow Talk Tori</p>
 <li><a href="https://www.montagar.com/~patj/dec/indexhandbooks.htm">Digital Equipment Corporation Handbooks</a></li>
 <li><a href="http://www.vmsresource.org.uk/dtj_archive.html">VMS Journal Archive</a></li>
-<li><a href="">Digital Equipment Corp Source Code.</a>
+<li><a href="https://en.wikipedia.org/wiki/Digital_Equipment_Corporation">Digital Equipment Corporation</a>
 </ul>
 
 No, Windows is not a fork of OpenVMS. Modern Windows (based on the Windows NT kernel) was written entirely from scratch by Microsoft, though its architecture was heavily inspired by VMS because they share the same lead designer.
