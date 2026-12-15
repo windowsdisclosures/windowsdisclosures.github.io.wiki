@@ -9,9 +9,12 @@
 <p>My Grandfather was first gunner in WWII in the Navy.</p>
 <p>Mom called a Atlanta, Ga Radio Station DJ and asked for a copy of Pearl Jam's Private Radio in 1994. Including the after party.</p>
 <p>Worked in interior design win Mica Montgomery 96-99 Tell Tori Spelling of 90210 to give me my PILLAR Brian Williams of NBC Pillow Talk Tori</p>
-<p>In 2001 I was watching the Today show on NBC and Katie Couric questioned quality of America by saying the name 'Jonathan' which means 'American' in Webster's Dictionary then the twin towers were hit under supervision of NBC's Bob Wright. I've been in therapy ever since.</p>
 
 <p>In 1998 I was approved for for Macromedia's Corporate Program with Disney. I gave speeches at ETSU. The Computer Science Admin said he would sponsor the Group and did. Hung out with the FBI in the Computer Science Lab's at ETSU.</p>
+
+<p>In 2001 I was watching the Today show on NBC and Katie Couric questioned quality of America by saying the name 'Jonathan' which means 'American' in Webster's Dictionary then the twin towers were hit under supervision of NBC's Bob Wright. I've been in therapy ever since.</p>
+
+
 
 <p>I graduated the University of Virginia in 2013 and was put back in the 2004 catalog.</p>
 
