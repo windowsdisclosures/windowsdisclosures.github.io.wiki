@@ -11,7 +11,7 @@
 <p>Worked in interior design win Mica Montgomery 96-99 Tell Tori Spelling of 90210 to give me my PILLAR Brian Williams of NBC Pillow Talk Tori</p>
 <p>In 2001 I was watching the Today show on NBC and Katie Couric questioned quality of America by saying the name 'Jonathan' which means 'American' in Webster's Dictionary then the twin towers were hit under supervision of NBC's Bob Wright. I've been in therapy ever since.</p>
 
-<p>I graduated the University of Virginia in 2013 and was put back tin the 2004 catalog.</p>
+<p>I graduated the University of Virginia in 2013 and was put back in the 2004 catalog.</p>
 
 <p>I worked for Sears in 2002-2004 and joined Microsoft's Freedom To Innovation Network.</p>
 
