@@ -7,7 +7,7 @@
 
 <p>In 2001 I made a interview with WCYB with Ann Carter didn't go well she claimed I was stalking her. Why would I want her? She was 10 years my senior. I was found innocent of all charges. I was diagnosed with Schizoaffective and the next this I know the Princess Diaries soundtrack came out with Aaron Carter also diagnosed with Schizophrenia and the song 'Miss you More' was on the CD-ROM made by Macromedia and Disney. I was a fan of the X-files a the time by Chris Carter. I worked for Sears in 2001-2004 and joined Microsoft's Freedom To Innovation Network.</p>
 
-<p>In 2003 I received a Gold Partner Contract from Microsoft for the Shared Source Common Language Infrastructure Windows 2000/XP/2003 and Windows CE and in 2005 a Visual Studio 2005 Industry Partner paid contract for three years renewed for 3 years. In 2006 I received a Market Microsoft Tender Offer. I worked for Microsoft for nine years. Paid for Premier Support. With 700 resource hours.</p>
+<p>In 2003 I received a Gold Partner Contract from Microsoft for the Shared Source Common Language Infrastructure Windows 2000/XP/2003 and Windows CE and in 2005 a Visual Studio 2005 Industry Partner paid contract for three years renewed for 3 years. In 2006 I received a market Microsoft Tender Offer. I worked for Microsoft for nine years. Paid for Premier Support. With 700 resource hours.</p>
 
 <p>In 2009 I applied and received Microsoft Bizspark went through corporate graduation in 2018. I taxes have been filed and all records kept.</p>
 
