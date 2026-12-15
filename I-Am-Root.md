@@ -10,6 +10,9 @@
 <p>Mom called a Atlanta, Ga Radio Station DJ and asked for a copy of Pearl Jam's Private Radio in 1994. Including the after party.</p>
 <p>Worked in interior design win Mica Montgomery 96-99 Tell Tori Spelling of 90210 to give me my PILLAR Brian Williams of NBC Pillow Talk Tori</p>
 <p>In 2001 I was watching the Today show on NBC and Katie Coric questioned quality of America by saying the name 'Jonathan' which means 'American' in Webster's Dictionary then the twin towers were hit under supervision of NBC's Bob Wright. I've been in therapy ever since.</p>
+
+<p>I graduated the University of Virginia in 2013 and was put back tin the 2004 catalog</p>
+
 <p>I worked for Sears in 2002-2004 and joined Microsoft's Freedom To Innovation Network.</p>
 
 <p>No, Windows is not a fork of OpenVMS. Modern Windows (based on the Windows NT kernel) was written entirely from scratch by Microsoft, though its architecture was heavily inspired by VMS because they share the same lead designer.</p>
