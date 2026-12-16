@@ -1,4 +1,4 @@
-            <ul >
+            <ul>
 
             <li><a class="dropdown-item" href="https://github.com/jonathandarwinmoore">Jonathan David Allen Moore Github</a></li>
             <li><a class="dropdown-item" href="microsofthome/index.html">Microsoft Home</a></li>
@@ -28,12 +28,13 @@
 	</ul>	
                 
                 
- 		
+ 		<ul>
                 <li><a class="dropdown-item" href="https://develop.kde.org/docs/getting-started/building/craft/">Building KDE Software with Craft</a></li>
                 <li><a class="dropdown-item" href="https://en.wikipedia.org/wiki/Development_of_Windows_Vista">Development of Windows Vista</a></li>                
                 <li><a class="dropdown-item" href="programs/MicrosoftSharedSource/Windows8MSFTResearchProgram/vault7">Windows 8 Research Program CIA</a></li>                
                 <li><a class="dropdown-item" href="">Microsoft Design ToolBox</a></li>
 </ul>
+<ul>
  <li class="nav-item dropdown">
 <a class="nav-link dropdown-toggle" href="patents.html" id="navbarLightDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false">Microsoft PDC's</a>
 <ul class="dropdown-menu dropdown-menu-light" aria-labelledby="navbarLightDropdownMenuLink">
@@ -43,7 +44,7 @@
 <li><a class="dropdown-item" href="https://archive.org/details/4074_twiwmtb">Lonhorn Build 4074</a></li>
 <li><a class="dropdown-item" href="https://learn.microsoft.com/en-us/shows/pdc-2005/">Microsoft PDC 2005</a></li>
 </ul>
-
+<ul>
 <li class="nav-item dropdown">
 <a class="nav-link dropdown-toggle" href="patents.html" id="navbarLightDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false">Microsoft Patterns Practices</a>
 <ul class="dropdown-menu dropdown-menu-light" aria-labelledby="navbarLightDropdownMenuLink">
