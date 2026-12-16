@@ -20,4 +20,4 @@ Henrietta Moore
 <li> Reference: See more on the <a href="https://en.wikipedia.org/wiki/Henrietta_Moore">Henrietta Moore Wikipedia biography.</a></li>
 </ul>
 
-<p>My Family has a copy of this on a 100 Terabyte NAS</p>
+<p>My family has a copy of this on a 100 Terabyte NAS</p>
