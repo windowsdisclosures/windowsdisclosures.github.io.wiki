@@ -1,2 +1,2 @@
-<a href="https://www.psychologytoday.com/us/blog/biocentrism/201112/does-the-soul-exist-evidence-says-yes">Does the Soul Exist? Evidence Says ‘Yes’</a>
-<a href="https://medium.com/@asolotravelersdiary/the-physics-of-life-chapter-1-the-butterfly-effect-1e98d4602fd8">The Physics of Life The Butterfly Effect</a>
+<li><a href="https://www.psychologytoday.com/us/blog/biocentrism/201112/does-the-soul-exist-evidence-says-yes">Does the Soul Exist? Evidence Says ‘Yes’</a></li>
+<li><a href="https://medium.com/@asolotravelersdiary/the-physics-of-life-chapter-1-the-butterfly-effect-1e98d4602fd8">The Physics of Life The Butterfly Effect</a></li>
