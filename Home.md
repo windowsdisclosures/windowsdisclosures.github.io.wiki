@@ -113,3 +113,6 @@ Another one was the igunana scene and the mental ward scenes in the movie the Hu
 <li><a class="dropdown-item" href="https://www.amazon.com/Hard-Drive-Making-Microsoft-Empire/dp/0471568864">Hard Drive Bill Gates and the Making of the Microsoft Empire</a></li>
 <li><a class="dropdown-item" href="https://www.amazon.com/Law-Justice-International-Global-Security/dp/1409464954">Law of War</a></li>
 </ul>
+
+<h3>Jonathan's Blog</h3>
+<li><a class="dropdown-item" href="https://sphinxlogic.blogspot.com/">Jonathan Romanov Moore's MVP Blog</a></li>
