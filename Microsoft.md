@@ -4,8 +4,7 @@
  <li><a class="dropdown-item" href="https://techcommunity.microsoft.com/users/jonathanmoore/359674">Jonathan Moore and the Tech Community</a></li>
  <li><a class="dropdown-item" href="https://news.microsoft.com/source/2002/02/21/microsoft-announces-major-expansion-of-shared-source-initiativeproviding-source-code-to-systems-integrators/">Microsoft Announces Major Expansion of Shared Source Initiative</a></li>
 <li><a class="dropdown-item" href="sharedsource.html">Shared Source</a></li>
-<li><a class="dropdown-item" href="https://techcommunity.microsoft.com/category/publicsector/blog/publicsectorblog">Microsoft's Public Sector Blog</a></li>
-<li><a class="dropdown-item" href="https://sphinxlogic.blogspot.com/">Jonathan Romanov Moore's MVP Blog</a></li>                 
+<li><a class="dropdown-item" href="https://techcommunity.microsoft.com/category/publicsector/blog/publicsectorblog">Microsoft's Public Sector Blog</a></li>                
 <li><a class="dropdown-item" href="https://en.wikipedia.org/wiki/PDP-10">PDP-10</a></li>
 <li><a class="dropdown-item" href="https://en.wikipedia.org/wiki/GEM_(desktop_environment)">GEM Desktop</a></li>
 <li><a class="dropdown-item" href="http://www.deltasoft.com/">GEM Desktop Sources</a></li>
