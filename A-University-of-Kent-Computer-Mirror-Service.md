@@ -5,11 +5,12 @@
 The query "the university of Kent wikipedia moore" likely connects the University of Kent with Henrietta Moore, who began her academic career as a Lecturer in Social Anthropology there in 1985, or points to the University of Kent itself.
 
 University of Kent
-
-• Overview: Founded by royal charter on 4 January 1965 (formerly the University of Kent at Canterbury), it operates across Canterbury, Medway, and Tonbridge campuses.
-• Recent Merger: Merged with the University of Greenwich on 1 August 2026 as an academic division within the London and South East University Group (LASE).
-• Notable Alumni: Includes literature Nobel laureates Sir Kazuo Ishiguro and Abdulrazak Gurnah.
-• Reference: Read the full University of Kent Wikipedia overview.
+<ul>
+<li> Overview: Founded by royal charter on 4 January 1965 (formerly the University of Kent at Canterbury), it operates across Canterbury, Medway, and Tonbridge campuses.</li>
+<li> Recent Merger: Merged with the University of Greenwich on 1 August 2026 as an academic division within the London and South East University Group (LASE).</li>
+<li> Notable Alumni: Includes literature Nobel laureates Sir Kazuo Ishiguro and Abdulrazak Gurnah.</li>
+<li> Reference: Read the full University of Kent Wikipedia overview.</li>
+</ul>
 
 Henrietta Moore
 
