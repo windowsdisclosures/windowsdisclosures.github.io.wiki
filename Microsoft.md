@@ -1,4 +1,4 @@
-            <ul class="dropdown-menu dropdown-menu-light" aria-labelledby="navbarLightDropdownMenuLink">
+            <ul >
 
             <li><a class="dropdown-item" href="https://github.com/jonathandarwinmoore">Jonathan David Allen Moore Github</a></li>
             <li><a class="dropdown-item" href="microsofthome/index.html">Microsoft Home</a></li>
@@ -25,7 +25,7 @@
                 <li><a class="dropdown-item" href="https://archive.org/details/windows-neptune-build-5111_20221215">Windows Neptune Build 5111</a></li>
                 <li><a class="dropdown-item" href="https://en.wikipedia.org/wiki/Development_of_Windows_XP">Development of Windows XP</a></li>
 <li><a class="dropdown-item" href="https://www.microsoft.com/en-us/download/details.aspx">Introducing System.Transactions in the Microsoft .NET Framework version 2.0</a></li>
-		
+	</ul>	
                 
                 
  		
