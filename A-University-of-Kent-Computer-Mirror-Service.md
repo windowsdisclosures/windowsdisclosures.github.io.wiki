@@ -17,5 +17,5 @@ Henrietta Moore
 <ul>
 <li> Connection to Kent: Started her academic career as a Lecturer in Social Anthropology at the University of Kent in 1985.</li>
 <li> Later Career: Went on to hold senior positions at the University of Cambridge (including William Wyse Chair of Social Anthropology) and UCL.</li>
-<li> Reference: See more on the Henrietta Moore Wikipedia biography.</li>
+<li> Reference: See more on the <a href="https://en.wikipedia.org/wiki/Henrietta_Moore">Henrietta Moore Wikipedia biography.</a></li>
 </ul>
