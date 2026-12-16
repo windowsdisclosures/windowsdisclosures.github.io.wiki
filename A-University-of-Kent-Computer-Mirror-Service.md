@@ -1,3 +1,18 @@
 <ul>
 <li><a href="https://www.mirrorservice.org">A University of Kent Computer Mirror Service</a></li>
 </ul>
+
+The query "the university of Kent wikipedia moore" likely connects the University of Kent with Henrietta Moore, who began her academic career as a Lecturer in Social Anthropology there in 1985, or points to the University of Kent itself.
+
+University of Kent
+
+• Overview: Founded by royal charter on 4 January 1965 (formerly the University of Kent at Canterbury), it operates across Canterbury, Medway, and Tonbridge campuses.
+• Recent Merger: Merged with the University of Greenwich on 1 August 2026 as an academic division within the London and South East University Group (LASE).
+• Notable Alumni: Includes literature Nobel laureates Sir Kazuo Ishiguro and Abdulrazak Gurnah.
+• Reference: Read the full University of Kent Wikipedia overview.
+
+Henrietta Moore
+
+• Connection to Kent: Started her academic career as a Lecturer in Social Anthropology at the University of Kent in 1985.
+• Later Career: Went on to hold senior positions at the University of Cambridge (including William Wyse Chair of Social Anthropology) and UCL.
+• Reference: See more on the Henrietta Moore Wikipedia biography.
