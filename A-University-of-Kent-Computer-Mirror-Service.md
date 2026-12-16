@@ -2,7 +2,7 @@
 <li><a href="https://www.mirrorservice.org">A University of Kent Computer Mirror Service</a></li>
 </ul>
 
-The query "the university of Kent wikipedia moore" likely connects the University of Kent with Henrietta Moore, who began her academic career as a Lecturer in Social Anthropology there in 1985, or points to the University of Kent itself.
+The University of Kent with Henrietta Moore, who began her academic career as a Lecturer in Social Anthropology there in 1985, or points to the University of Kent itself.
 
 University of Kent
 <ul>
