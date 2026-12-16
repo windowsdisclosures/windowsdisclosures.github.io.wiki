@@ -1,8 +1,8 @@
             <ul class="dropdown-menu dropdown-menu-light" aria-labelledby="navbarLightDropdownMenuLink">
 
-                <!--<li><a class="dropdown-item" href="https://github.com/jonathandarwinmoore">Jonathan David Allen Moore Github</a></li>
+            <li><a class="dropdown-item" href="https://github.com/jonathandarwinmoore">Jonathan David Allen Moore Github</a></li>
             <li><a class="dropdown-item" href="microsofthome/index.html">Microsoft Home</a></li>
-            <li><a class="dropdown-item" href="https://techcommunity.microsoft.com/users/jonathanmoore/359674">Jonathan Moore and the Tech Community</a></li>-->
+            <li><a class="dropdown-item" href="https://techcommunity.microsoft.com/users/jonathanmoore/359674">Jonathan Moore and the Tech Community</a></li>
 
                 <li><a class="dropdown-item" href="https://news.microsoft.com/source/2002/02/21/microsoft-announces-major-expansion-of-shared-source-initiativeproviding-source-code-to-systems-integrators/">Microsoft Announces Major Expansion of Shared Source Initiative</a></li>
                 <li><a class="dropdown-item" href="sharedsource.html">Shared Source</a></li>
