@@ -49,4 +49,4 @@
 <li><a class="dropdown-item" href="moovieazure/index.html">Microsoft Azure Internals</a></li>
 <li><a class="dropdown-item" href="https://thechipletter.substack.com/p/how-long-will-x86-endure">How Long will x86 Endure</a></li>
 <li><a class="dropdown-item" href="https://www.youtube.com/watch?v=aDaOgu2CQtI">Pearl Jam's 'Do the Evolution'</a></li>
- 
+<li><a class="dropdown-item" href="https://www.microsoft.com/en-us/windows-server/blog/2012/06/28/open-management-infrastructure/">Open Management Infrastructure </a></li> 
