@@ -116,3 +116,6 @@ Another one was the igunana scene and the mental ward scenes in the movie the Hu
 
 <h3>Jonathan's Blog</h3>
 <li><a class="dropdown-item" href="https://sphinxlogic.blogspot.com/">Jonathan Romanov Moore's MVP Blog</a></li>
+
+<h3>Microsoft Tech Community</h3>
+<li><a class="dropdown-item" href="https://techcommunity.microsoft.com/users/jonathanmoore/359674">Jonathan Moore and the Tech Community</a></li>
