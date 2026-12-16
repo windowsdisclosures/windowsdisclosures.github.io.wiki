@@ -7,11 +7,9 @@
 <li><a class="dropdown-item" href="https://en.wikipedia.org/wiki/GEM_(desktop_environment)">GEM Desktop</a></li>
 <li><a class="dropdown-item" href="http://www.deltasoft.com/">GEM Desktop Sources</a></li>
 <li><a class="dropdown-item" href="https://en.wikipedia.org/wiki/Visi_On">Visi-On</a></li>
-<li><a class="dropdown-item" href="https://ftp.zx.net.nz/pub/mirror/gatekeeper.dec.com/">DEC GateKeeper</a></li>
 <li><a class="dropdown-item" href="https://www.os2museum.com/wp/dos/dos-1-0-and-1-1/">DOS 1.0</a></li>
 <li><a class="dropdown-item" href="https://ftp.zx.net.nz/pub/mirror/ftp.borland.com/">Borland</a></li>
 <li><a class="dropdown-item" href="https://archive.org/details/walnutcreekcdrom">Walnut Creek Collection</a></li>
-<li><a class="dropdown-item" href="https://en.wikipedia.org/wiki/DEC_MICA">DEC MICA</a></li>
 <li><a class="dropdown-item" href="https://archive.org/details/4.4_BSD_Lite_Export_Walnut_Creek_June_1994">OpenNT</a></li>
 <li><a class="dropdown-item" href="https://www.sco.com/skunkware/">SCO Skunkware</a></li>
 <li><a class="dropdown-item" href="https://www.sourceware.org/">Sourceware</a></li>
