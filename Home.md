@@ -117,4 +117,4 @@ Another one was the igunana scene and the mental ward scenes in the movie the Hu
 <li><a class="dropdown-item" href="https://github.com/jonromanovmoore">Jonathan David Allen Moore Github</a></li>
 
 <h3>Freud on Stuttering Children</h3>
-<li><a href="https://journals.sagepub.com/doi/10.1177/000306515800600211">Freud's Contributions on Stuttering</a></li>
+<li><a href="https://psychiatryonline.org/doi/abs/10.1176/appi.psychotherapy.1960.14.1.210">Freud's Contributions on Stuttering</a></li>
