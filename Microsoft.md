@@ -40,4 +40,15 @@
 <li><a class="dropdown-item" href="https://prismlibrary.github.io/index.html">The Prism Library Patterns</a></li>
 <li><a class="dropdown-item" href="https://www.microsoft.com/en-us/download/details.aspx?id=42026">Cloud Paterns</a></li>
 <li><a class="dropdown-item" href="https://learn.microsoft.com/en-us/dotnet/architecture/maui/dependency-injection">Depencency Injection with MAUI</a></li>
-</ul>
+<li><a class="dropdown-item" href="https://github.com/chef/chef">Chef</a></li>
+<li><a class="dropdown-item" href="https://github.com/puppetlabs">Puppetlabs</a></li>
+<li><a class="dropdown-item" href="https://github.com/saltstack">SaltStack</a></li>
+<li><a class="dropdown-item" href="https://github.com/cloudfoundry-attic">Cloud Foundry</a></li>
+<li><a class="dropdown-item" href="https://azure.github.io/azure-sdk/releases/latest/">Microsoft Azure SDK's</a></li>
+<li><a class="dropdown-item" href="https://learn.microsoft.com/en-us/previous-versions/azure/windows-server-azure-pack/dn296435(v=technet.10)">Windows Server Azure Pack</a></li>
+<li><a class="dropdown-item" href="https://ia600108.us.archive.org/view_archive.php?archive=/35/items/microsoftvirtualacadamy2019/English/Course%2047048%20-%20Build%20a%20Private%20Cloud%20with%20Windows%20Server%20%26%20System%20Center%20Jump%20Start.zip">Course 47048 - Build a Private Cloud with Windows Server & System Center Jump Start</a></li>
+<li><a class="dropdown-item" href="slides/Azure/Slide Presentation.pptx">Azure Stack Slide</a></li>
+<li><a class="dropdown-item" href="moovieazure/index.html">Microsoft Azure Internals</a></li>
+<li><a class="dropdown-item" href="https://thechipletter.substack.com/p/how-long-will-x86-endure">How Long will x86 Endure</a></li>
+<li><a class="dropdown-item" href="https://www.youtube.com/watch?v=aDaOgu2CQtI">Pearl Jam's 'Do the Evolution'</a></li>
+ 
