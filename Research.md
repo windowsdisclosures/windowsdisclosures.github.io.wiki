@@ -1,3 +1,4 @@
 <li><a href="https://www.psychologytoday.com/us/blog/biocentrism/201112/does-the-soul-exist-evidence-says-yes">Does the Soul Exist? Evidence Says ‘Yes’</a></li>
 <li><a href="https://medium.com/@asolotravelersdiary/the-physics-of-life-chapter-1-the-butterfly-effect-1e98d4602fd8">The Physics of Life The Butterfly Effect</a></li>
 <li><a href="https://hotcorn.com/en/movies/news/will-lies-lies-christopher-nolan-movies/">Alternative facts and total fiction | The many lies of Christopher Nolan</a>
+<li><a href="https://www.bbc.com/news/articles/cqdr8zxrr3dxo">Meta fined $25bn for 'lies' over user data privacy</a>
