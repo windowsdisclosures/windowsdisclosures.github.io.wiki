@@ -1,4 +1,5 @@
- <li class="nav-item dropdown">
+<ul> 
+<li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="patents.html" id="navbarLightDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false">Microsoft</a>
             <ul class="dropdown-menu dropdown-menu-light" aria-labelledby="navbarLightDropdownMenuLink">
 
