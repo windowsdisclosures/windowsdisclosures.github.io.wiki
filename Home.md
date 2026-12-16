@@ -49,6 +49,7 @@ Jonathan R Moore
 <li><a href="https://en.wikipedia.org/wiki/DEC_MICA">DEC MICA</a>
 <li><a href="https://www.montagar.com/~patj/dec/indexhandbooks.htm">Digital Equipment Corporation Handbooks</a></li>
 <li><a href="http://www.vmsresource.org.uk/dtj_archive.html">VMS Journal Archive</a></li>
+<li><a href="https://ftp.zx.net.nz/pub/mirror/gatekeeper.dec.com/">DEC GateKeeper</a></li>
 </ul>
 </p>
 
