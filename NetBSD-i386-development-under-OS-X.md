@@ -21,7 +21,9 @@ Now it’s time to install NetBSD under the new disk. We need to do this manuall
 
 Unpack the NetBSD sets by doing: for f in ~/NetBSD/i386/binary/sets/[bcegmt]*.tgz; do sudo tar xzpf $f; done.
 Create the device files in dev by executing the following: cd dev && sudo ./MAKEDEV -m ${TOOLDIR}/bin/nbmknod all. TOOLDIR points to the directory holding the cross tools you built before.
-Create a minimal etc/fstab. E.g.:
+Create a minimal etc/fstab. 
+
+E.g.:
 /dev/wd0f / ffs rw 1 2
 /dev/wd0e /boot msdos ro,-l 0 0
 
